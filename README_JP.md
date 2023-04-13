@@ -33,7 +33,7 @@ https://github.com/kitadai31/revanced-manager-android6-7
 ## 🧩 パッチ一覧
 
 ### [📦 `com.google.android.youtube`](https://play.google.com/store/apps/details?id=com.google.android.youtube)
-(省略)
+(英語版にあるので省略)
 
 ## Todo
 2.160.1ベースをやめて最新版のRVXをベースに作り直したい。 (メンテナンス性の向上🔧、更新された翻訳🌍、様々な新機能の反映✨のために)
