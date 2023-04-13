@@ -4,14 +4,14 @@
 Android 6.0～7.1ユーザー向けの、YouTube 17.34.36用の非公式のReVanced Extendedです。  
 inotia00氏の ReVanced Extended の [v2.160.1](https://github.com/inotia00/revanced-patches/releases/tag/v2.160.1) に基づいています。
 
-## About
-Android6～7で使える最後のYouTubeのバージョンは**17.34.36**ですが、最新のReVancedやReVanced Extendedは17.34.36に対応していません。  
+## 概要
+Android6～7で使える最後のYouTubeアプリは**17.34.36**ですが、最新のReVancedやReVanced Extendedは17.34.36に対応していません。  
 しかし、Extendedの2.160.1までは、正式にサポートされていたわけではないものの、大部分のパッチが機能していました。
 
 そこで私は、YouTube 17.34.36のためにRVXの2.160.1をフォークし、一部の問題を修正し、また、新しいバージョンのパッチから一部の機能をバックポートしました。
 
 ## ビルドが簡単
-RVX公式の2.160.1をパッチしようとする場合、ReVanced ManagerやReVanced Builderにはパッチの「特定のバージョン」を選択してパッチする機能が存在しないので、難易度が高いrevanced-cliを使うしかありません。
+RVX公式の2.160.1を17.34.36パッチしようとする場合、ReVanced ManagerやReVanced Builderにはパッチの「特定のバージョン」を選択してパッチする機能が存在しないので、難易度が高いrevanced-cliを使うしかありません。
 
 一方で、このパッチは独立したGitHubリポジトリに公開されているため、ReVanced ManagerやReVanced Builderでもパッチソースを変更すれば使用できるというメリットがあります。
 
@@ -26,7 +26,7 @@ https://github.com/kitadai31/revanced-manager-android6-7
 なお、この「revanced-patches-android6-7」については私のメインスマホである 富士通 arrowsM04（Snapdragon 410、RAM 2GB）で正常にパッチが完走することを確認していますが、推奨パッチで完走までに**45分**かかりました。
 
 ## ビルド方法
-[documantationのページ](https://github.com/kitadai31/revanced-patches/wiki/How-to-build)を参照ください。
+[documantationのページ](https://github.com/kitadai31/revanced-patches/wiki/How-to-build)を参照ください。(英語となっておりますが、Google翻訳などを駆使してください。)
 
 他にも情報が[documantation](https://github.com/kitadai31/revanced-patches-android6-7/wiki)にあります。
 
@@ -39,11 +39,11 @@ https://github.com/kitadai31/revanced-manager-android6-7
 2.160.1ベースをやめて最新版のRVXをベースに作り直したい。 (メンテナンス性の向上🔧、更新された翻訳🌍、様々な新機能の反映✨のために)
 
 ## 後継ソフト求む
-恥ずかしながら、私はリバースエンジニアリングにあまり詳しくありません。それどころかプログラミングすらあまり詳しくありません。すべての変更は単なるコピペです。(でもsmaliは少しわかりますが :D)  
+恥ずかしながら、私はリバースエンジニアリングにあまり詳しくありません。それどころか、プログラミングすらあまり詳しくありません。すべての変更は単なるコピペに過ぎません。(でもsmaliは少しわかります :D)  
 そのため、私の力では新しいパッチを自力で作成することができません。
 
-もし私の他にYouTube17.34.36用にReVancedパッチを作成して公開しようと思っている人がいる場合は、遠慮はしないでください！  
-もしこれの他にもっと優秀なYouTube17.34.36用のReVancedパッチが登場したら、私はすぐにやめるつもりです
+もし私の他にYouTube17.34.36用にReVancedパッチを作成して公開しようと思っている人がいる場合は、遠慮しないで公開してください！  
+もしこれの他にもっと優秀なYouTube17.34.36用のReVancedパッチが登場したら、私はすぐにこれの公開をやめ、それに誘導します。
 
 ## クレジット
 [@inotia00](https://github.com/inotia00)  
