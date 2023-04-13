@@ -11,15 +11,17 @@ Android6～7で使える最後のYouTubeのバージョンは**17.34.36**です�
 そこで私は、YouTube 17.34.36のためにRVXの2.160.1をフォークし、一部の問題を修正し、また、新しいバージョンのパッチから一部の機能をバックポートしました。
 
 ## ビルドが簡単
-RVX公式の2.160.1をパッチしようとする場合、ReVanced ManagerやReVanced Builderではパッチの「特定のバージョン」を選択してパッチすることができないので、revanced-cli(高難易度)を使うしかありません。  
-一方で、このパッチは独立したGitHubリポジトリに公開されているため、ReVanced ManagerやReVanced Builderでもパッチソースを変更すれば使用できるというメリットもあります。
+RVX公式の2.160.1をパッチしようとする場合、ReVanced ManagerやReVanced Builderにはパッチの「特定のバージョン」を選択してパッチする機能が存在しないので、難易度が高いrevanced-cliを使うしかありません。
+
+一方で、このパッチは独立したGitHubリポジトリに公開されているため、ReVanced ManagerやReVanced Builderでもパッチソースを変更すれば使用できるというメリットがあります。
 
 <img src="https://user-images.githubusercontent.com/90122968/230283820-dd55a454-6267-43dc-a6c0-eb1b6f5f4e15.png" width="240"><br>
 
-さらに、ReVanced ManagerをAndroid6.0～7.1で動作させることにも成功しました。  
-そのため、Termuxを使いたくない人でも**古い泥単体**でReVancedをビルドできます。  
+さらに、私はReVanced ManagerをAndroid6.0～7.1で動作させることにも成功しました。  
+そのため、Termuxを使いたくない人でも古い泥**「単体」**でReVancedをビルドできます！  
 https://github.com/kitadai31/revanced-manager-android6-7
 
+> **Note**  
 > ただし、安定性や性能の問題から、他に新しい端末を持っている方はそちらでAPKにパッチすることをお勧めします。  
 もし古い泥単体でやりたい場合でも、ReVanced BuilderやReVanced CLIが分かる方はそちらを使った方が安定すると思います。  
 この「revanced-patches-android6-7」については私のメインスマホである 富士通 arrowsM04（Snapdragon 410、RAM 2GB）で正常にパッチが完走することを確認していますが、推奨パッチで完走までに**45分**かかりました。
