@@ -1,9 +1,10 @@
-## Method 1. Using ReVanced Manager builds for Android 6.0-7.1 provided by me
+## Method 1. Using "ReVanced Manager builds for Android 6.0-7.1"
 I have successfully made ReVanced Manager work on Android 6.0-7.1!
 
+ReVanced Manager builds for Android 6.0-7.1  
 https://github.com/kitadai31/revanced-manager-android6-7
 
-Using this modified ReVanced Manager, you can build YouTube ReVanced easily with your Android 6 or 7 device alone.
+Using this modified version of ReVanced Manager, you can build YouTube ReVanced easily with your Android 6 or 7 device alone.
 
 ### Procedure
 
@@ -22,7 +23,7 @@ https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtub
 
 <img src="https://user-images.githubusercontent.com/90122968/230283820-dd55a454-6267-43dc-a6c0-eb1b6f5f4e15.png" width="240"><br>
 
-5. **Restart Manager**
+5. **Restart Manager (important)**
 6. Open [Patcher]
 7. Tap [Storage] button and choose the APK which you downloaded in step 1.
 
