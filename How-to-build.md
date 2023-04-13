@@ -1,3 +1,54 @@
-## 1. Using official ReVanced Manager on your Android 8.0+ device
+## Method 1. Using ReVanced Manager builds for Android 6.0-7.1 provided by me
+I have successfully made ReVanced Manager work on Android 6.0-7.1!
 
-If you have Android 8.0+ device, you can use official ReVanced Manager in order to build ReVanced for Android 6 & 7.
+https://github.com/kitadai31/revanced-manager-android6-7
+
+Using this modified ReVanced Manager, you can build YouTube ReVanced easily with your Android 6 or 7 device alone.
+
+### Procedure
+
+1. Download YouTube 17.34.36 APK from APKMirror. (Just download. DO NOT install it.)  
+https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtube-17-34-36-2-android-apk-download/
+2. Download ReVanced Manager
+3. Open [Settings] > [Sources]
+4. Change three items
+
+| Setting | value |
+| ---- |---- |
+| Patches organization | kitadai31 |
+| Patches source | revanced-patches-android6-7 |
+| Integrations organization | kitadai31 |
+| Integrations source | *(no change)* |
+
+<img src="https://user-images.githubusercontent.com/90122968/230283820-dd55a454-6267-43dc-a6c0-eb1b6f5f4e15.png" width="240"><br>
+
+5. **Restart Manager**
+6. Open [Patcher]
+7. Tap [Storage] button and choose the APK which you downloaded in step 1.
+
+<img src="https://user-images.githubusercontent.com/90122968/231641318-56b4bf51-b828-4ad3-b7fd-f59f8e14bb67.png" width="240"><br>
+
+8. Tap [Recommended] button at first. Then customize if you want.
+
+9. Tap [Patch] button.
+
+cf. https://github.com/inotia00/revanced-documentation/wiki/Method-3.-Using-official-ReVanced-Manager-(Android)
+
+## Method 2. Using official ReVanced Manager on Android 8.0+ device
+If you have other Android 8.0+ device, you can use official ReVanced Manager in order to build ReVanced for Android 6 & 7.  
+If your device is high-spec, this is much faster than building on old device.
+
+The procedure is the same as Method 1.
+
+## Method 3. Using ReVanced Builder
+ReVanced Builder is GUI software to build ReVanced apps developed by reisxd.  
+
+(PC) https://github.com/reisxd/revanced-builder/releases/latest  
+(Android) https://github.com/reisxd/revanced-builder/wiki/How-to-use-revanced-builder-on-Android
+
+Change source settings as this image.
+
+<img src="https://user-images.githubusercontent.com/90122968/231650396-1011905f-5594-47d1-8413-ea33682ee9ae.png" width="360">
+
+## Method 4. Using ReVanced CLI
+(Please let me omit)
