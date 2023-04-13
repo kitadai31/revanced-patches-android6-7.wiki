@@ -21,10 +21,9 @@ RVX公式の2.160.1をパッチしようとする場合、ReVanced ManagerやReV
 そのため、Termuxを使いたくない人でも古い泥**「単体」**でReVancedをビルドできます！  
 https://github.com/kitadai31/revanced-manager-android6-7
 
-> **Note**  
-> ただし、安定性や性能の問題から、他に新しい端末を持っている方はそちらでAPKにパッチすることをお勧めします。  
+> ただし、安定性や性能の問題から、他に新しい端末を持っている方はそちらで17.34.36のAPKにパッチした方がいいかもしれません。  
 もし古い泥単体でやりたい場合でも、ReVanced BuilderやReVanced CLIが分かる方はそちらを使った方が安定すると思います。  
-この「revanced-patches-android6-7」については私のメインスマホである 富士通 arrowsM04（Snapdragon 410、RAM 2GB）で正常にパッチが完走することを確認していますが、推奨パッチで完走までに**45分**かかりました。
+なお、この「revanced-patches-android6-7」については私のメインスマホである 富士通 arrowsM04（Snapdragon 410、RAM 2GB）で正常にパッチが完走することを確認していますが、推奨パッチで完走までに**45分**かかりました。
 
 ## ビルド方法
 [documantationのページ](https://github.com/kitadai31/revanced-patches/wiki/How-to-build)を参照ください。
