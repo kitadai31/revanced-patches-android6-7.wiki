@@ -1,5 +1,10 @@
 <p align="center"><a href="https://github.com/kitadai31/revanced-manager-android6-7#readme">English</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>日　本　語</b></p>
 
+# 【重要】現時点では、Android6.0では動作しません。
+申し訳ございません。現在修正中です。
+
+---
+
 # YouTube ReVanced for Android 6.0-7.1
 Android 6.0～7.1ユーザー向けの、YouTube 17.34.36用の非公式のReVanced Extendedです。  
 inotia00氏の ReVanced Extended の [v2.160.1](https://github.com/inotia00/revanced-patches/releases/tag/v2.160.1) に基づいています。
