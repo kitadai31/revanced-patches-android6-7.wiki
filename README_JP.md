@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/kitadai31/revanced-manager-android6-7#readme">English</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>日　本　語</b></p>
+<p align="center"><a href="https://github.com/kitadai31/revanced-patches-android6-7#readme">English</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>日　本　語</b></p>
 
 # 【重要】現時点では、Android6.0では動作しません。
 申し訳ございません。現在修正中です。
@@ -29,7 +29,7 @@ inotia公式の2.160.1を17.34.36にパッチするとなると、ReVanced Manag
 <img src="https://user-images.githubusercontent.com/90122968/230283820-dd55a454-6267-43dc-a6c0-eb1b6f5f4e15.png" width="240"><br>
 
 さらに、私はReVanced ManagerをAndroid6.0～7.1で動作させることにも成功しました。  
-そのため、Termux要らずで古い泥 **「単体」** でReVancedをビルドできます！  
+そのため、Termux要らずで古いAndroid **「単体」** でReVancedをビルドできます！  
 https://github.com/kitadai31/revanced-manager-android6-7
 
 > ただし、安定性や性能の問題から、他に新しい端末を持っている方はそちらでパッチをした方がいいかもしれません。
