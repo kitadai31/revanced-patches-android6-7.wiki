@@ -1,7 +1,6 @@
 <p align="center"><a href="https://github.com/kitadai31/revanced-patches-android6-7#readme">English</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>日　本　語</b></p>
 
-# 【重要】現時点では、Android6.0では動作しません。
-申し訳ございません。現在修正中です。
+(Android6.0でクラッシュする不具合は2.160.3で修正されました。)
 
 ---
 
@@ -13,13 +12,23 @@ inotia00氏の ReVanced Extended の [v2.160.1](https://github.com/inotia00/reva
 Android6～7で使える最後のYouTubeアプリは**17.34.36**ですが、最新のReVancedやReVanced Extendedは17.34.36に対応していません。  
 しかし、Extendedの**2.160.1**までは、正式にサポートされていたわけではないものの、大部分のパッチが機能していました。
 
-そこで私は、YouTube 17.34.36のためにRVXの2.160.1をフォークし、一部の問題を修正し、また、新しいバージョンのパッチから一部の機能をバックポートして、別の(Yet another)パッチを公開しました。
+そこで私は、YouTube 17.34.36のためにRVXの2.160.1をフォークし、非公式の別の(Yet another)パッチを公開しました。  
+2.160.1の一部の問題を修正し、新しいパッチから一部の機能(protobuf-spoofなど)をバックポートしています。
 
 ## ビルド方法
-[documantationのページ](https://github.com/kitadai31/revanced-patches/wiki/How-to-build)を参照ください。(英語となっておりますが、Google翻訳などを駆使してください。)
+[documantationのページ](https://github.com/kitadai31/revanced-patches/wiki/How-to-build)を参照ください。(英語だけどGoogle翻訳で読めます)
+
+また、私はReVanced ManagerをAndroid6.0～7.1で動作させることに成功しました。(Android6.0では動作しないっぽいが)  
+そのため、Termux要らずで普通のReVancedと同じくらい簡単にビルドできます！  
+https://github.com/kitadai31/revanced-manager-android6-7
+
+> ただし、安定性や性能の問題から、他に新しい端末を持っている方はそちらでパッチをした方がいいかもしれません。
+>
+> 一応この「revanced-patches-android6-7」については私のメインスマホである 富士通 arrowsM04（Snapdragon410、RAM2GB、Android7.1.1）で正常にパッチが完走することを確認していますが、推奨パッチで完走までに**45分**かかります。
 
 他にも情報が[documantation](https://github.com/kitadai31/revanced-patches-android6-7/wiki)にあります。
 
+<!--
 ## 特長
 ### ビルドが簡単
 inotia公式の2.160.1を17.34.36にパッチするとなると、ReVanced ManagerやReVanced Builderにはパッチの「特定のバージョン」を選択してパッチする機能が存在しないので、難易度が高いrevanced-cliを使うしかありません。
@@ -35,6 +44,7 @@ https://github.com/kitadai31/revanced-manager-android6-7
 > ただし、安定性や性能の問題から、他に新しい端末を持っている方はそちらでパッチをした方がいいかもしれません。
 >
 > 一応この「revanced-patches-android6-7」については私のメインスマホである 富士通 arrowsM04（Snapdragon410、RAM2GB、Android7.1.1）で正常にパッチが完走することを確認していますが、推奨パッチで完走までに**45分**かかります。
+-->
 
 ## 🧩 パッチ一覧
 
