@@ -13,7 +13,7 @@ Android6～7で使える最後のYouTubeアプリは**17.34.36**ですが、最�
 しかし、Extendedの**2.160.1**までは、正式にサポートされていたわけではないものの、大部分のパッチが機能していました。
 
 そこで私は、YouTube 17.34.36のためにRVXの2.160.1をフォークし、非公式の別の(Yet another)パッチを公開しました。  
-2.160.1の一部の問題を修正し、新しいパッチから一部の機能(protobuf-spoofなど)をバックポートしています。
+2.160.1の一部の問題を修正し、新しいバージョンから一部の機能(protobuf-spoofなど)をバックポートしています。
 
 ## ビルド方法
 [documantationのページ](https://github.com/kitadai31/revanced-patches/wiki/How-to-build)を参照ください。(英語だけどGoogle翻訳で読めます)
@@ -36,6 +36,18 @@ inotia公式の2.160.1を17.34.36にパッチするとなると、ReVanced Manag
 一方で、このパッチは独立したGitHubリポジトリに公開されているため、ReVanced ManagerやReVanced Builderでもパッチソースを変更すれば使用できるというメリットがあります。
 
 <img src="https://user-images.githubusercontent.com/90122968/230283820-dd55a454-6267-43dc-a6c0-eb1b6f5f4e15.png" width="240"><br>
+
+
+【英語】
+Because I released this on the GitHub repository, which means that you can use ReVanced Manager to build YT ReVanced for Android 6.0-7.1!  
+(but it requires other Android 8.0+ device)
+
+<img src="https://user-images.githubusercontent.com/90122968/226170799-f265a265-6ddf-4143-b27c-7dcec45f26bf.png" width="240">
+
+This is not able in the original RVX patches, as ReVanced Manager cannot select versions of patches/integrations.
+
+
+
 
 さらに、私はReVanced ManagerをAndroid6.0～7.1で動作させることにも成功しました。  
 そのため、Termux要らずで古いAndroid **「単体」** でReVancedをビルドできます！  
