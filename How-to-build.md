@@ -29,9 +29,15 @@ https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtub
 
 <img src="https://user-images.githubusercontent.com/90122968/231641318-56b4bf51-b828-4ad3-b7fd-f59f8e14bb67.png" width="240"><br>
 
-8. Tap [Recommended] button at first. Then customize if you want.
+After selected APK, make sure it is displayed like this.
 
-9. Tap [Patch] button.
+<img src="https://user-images.githubusercontent.com/90122968/232420305-6822b17c-0adc-470e-9d99-457463909d32.png" width="240"><br>
+
+8. Open [Select patches]
+
+9. Tap [Recommended] button at first. Then customize if you want.
+
+10. Tap [Patch] button.
 
 cf. https://github.com/inotia00/revanced-documentation/wiki/Method-3.-Using-official-ReVanced-Manager-(Android)
 
