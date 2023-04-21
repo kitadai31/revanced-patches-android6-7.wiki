@@ -54,7 +54,7 @@ After patch is completed, tap "Export APK" or "Share APK" in 3-dots menu and tra
 
 ## Method 3. Using Revancify
 Revancify is a TUI wrapper for Revanced patcher developed by decipher3114.  
-It has supported our patches since 2023/04/21.
+It has supported our patches since 2023/04/20.
 
 https://github.com/decipher3114/Revancify
 
