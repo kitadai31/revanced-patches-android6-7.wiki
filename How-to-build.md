@@ -7,8 +7,8 @@ https://github.com/kitadai31/revanced-manager-android6-7
 Using this modified version of ReVanced Manager, you can build YouTube ReVanced easily with your Android 7 device alone.
 
 > (Added 2023/04/21)  
-It turns out that this app doesn't work on Android 6.0. I'm sorry.  
-If you are using Android 6.0, please use another method.
+It turns out that Manager doesn't work on Android 6.0. I'm sorry.  
+If you are using Android 6.0, please use other build method.
 
 ### Procedure
 
@@ -46,7 +46,7 @@ After selected APK, make sure it is displayed like this.
 cf. https://github.com/inotia00/revanced-documentation/wiki/Method-3.-Using-official-ReVanced-Manager-(Android)
 
 ## Method 2. Using official ReVanced Manager on Android 8.0+ device
-If you have other Android 8.0+ device, you can use official ReVanced Manager in order to build ReVanced for Android 6 & 7.  
+If you have other Android 8.0+ device, you can use official ReVanced Manager in order to build ReVanced for Android 6 or 7.  
 If your device is high-spec, this is much faster than building on old device.
 
 The procedure is the same as Method 1.  
@@ -54,6 +54,7 @@ After patch is completed, tap "Export APK" or "Share APK" in 3-dots menu and tra
 
 ## Method 3. Using Revancify
 Revancify is a TUI wrapper for Revanced patcher developed by decipher3114.  
+It's available on Android device.  
 It has supported our patches since 2023/04/20.
 
 https://github.com/decipher3114/Revancify
@@ -69,4 +70,8 @@ Change source settings as this image.
 <img src="https://user-images.githubusercontent.com/90122968/231650396-1011905f-5594-47d1-8413-ea33682ee9ae.png" width="360">
 
 ## Method 5. Using ReVanced CLI
-(Please let me omit)
+https://github.com/revanced/revanced-cli
+
+```
+java -jar revanced-cli-2.20.1-all.jar -a youtube_17.34.36.apk -b revanced-patches-2.160.x.jar -m revanced-integrations-0.96.x.apk -c -o youtube_revanced_17.34.36.apk
+```
