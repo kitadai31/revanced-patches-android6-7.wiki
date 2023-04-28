@@ -17,7 +17,8 @@ Android6～7で使える最後のYouTubeアプリは**17.34.36**ですが、最�
 
 さらに、私はReVanced ManagerをAndroid7.xで動作させることに成功しました。(Android6.0は無理です)  
 そのため、Android7でもTermux要らずで普通のReVancedと同じくらい簡単にビルドできます！  
-https://github.com/kitadai31/revanced-manager-android6-7
+https://github.com/kitadai31/revanced-manager-android6-7  
+(Android6.0の方は他の方法でビルドできます。)
 
 > ただし、安定性や性能の問題から、他に新しい端末を持っている方はそちらでパッチをした方がいいかもしれません。
 >
