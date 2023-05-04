@@ -45,6 +45,8 @@ After selected APK, make sure it is displayed like this.
 
 cf. https://github.com/inotia00/revanced-documentation/wiki/Method-3.-Using-official-ReVanced-Manager-(Android)
 
+> If you got `(exit code = 135)` error while patching, your device is ARMv7 (32bit) and not supported.
+
 ## Method 2. Using official ReVanced Manager on Android 8.0+ device
 If you have other Android 8.0+ device, you can use official ReVanced Manager in order to build ReVanced for Android 6 or 7.  
 If your device is high-spec, this is much faster than building on old device.
