@@ -2,7 +2,7 @@
 I have successfully made ReVanced Manager work on Android 7.x!
 
 ReVanced Manager builds for Android 7  
-https://github.com/kitadai31/revanced-manager-android6-7
+https://github.com/kitadai31/revanced-manager-android7
 
 Using this modified version of ReVanced Manager, you can build YouTube ReVanced easily with your Android 7 device alone.
 
@@ -52,14 +52,19 @@ If your device is high-spec, this is much faster than building on old device.
 The procedure is the same as Method 1.  
 After patch is completed, tap "Export APK" or "Share APK" in 3-dots menu and transfer it to your A6/7 device.
 
-## Method 3. Using Revancify
-Revancify is a TUI wrapper for Revanced patcher developed by decipher3114.  
+## Method 3. Using Revancify (Android)
+Revancify is a TUI wrapper for Revanced CLI developed by decipher3114.  
 It's available on Android device.  
 It has supported our patches since 2023/04/20.
 
 https://github.com/decipher3114/Revancify
 
-## Method 4. Using ReVanced Builder
+It's much faster than ReVanced Manager.  
+On my A7.1 phone, Manager took 45 minutes to build, but Revancify took just 10 minutes!
+
+Also, Revancify is easier than Manager because it has automatic APK download feature.
+
+## Method 4. Using ReVanced Builder (PC/Android)
 ReVanced Builder is GUI software to build ReVanced apps developed by reisxd.  
 
 (PC) https://github.com/reisxd/revanced-builder/releases/latest  
@@ -69,7 +74,7 @@ Change source settings as this image.
 
 <img src="https://user-images.githubusercontent.com/90122968/231650396-1011905f-5594-47d1-8413-ea33682ee9ae.png" width="360">
 
-## Method 5. Using ReVanced CLI
+## Method 5. Using ReVanced CLI (PC)
 https://github.com/revanced/revanced-cli
 
 ```
