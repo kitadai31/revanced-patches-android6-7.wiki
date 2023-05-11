@@ -54,8 +54,6 @@ If your device is high-spec, this is much faster than building on old device.
 The procedure is the same as Method 1.  
 After patch is completed, tap "Export APK" or "Share APK" in 3-dots menu and transfer it to your A6/7 device.
 
-**※ Please use version 0.0.57!**
-
 ## Method 3. Using Revancify (Android)
 Revancify is a TUI wrapper for Revanced CLI developed by decipher3114.  
 It's available on Android device.  
