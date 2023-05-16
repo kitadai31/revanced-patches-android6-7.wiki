@@ -1,14 +1,16 @@
-## Method 1. Using "ReVanced Manager builds for Android 7" (Android 7.x Only)
-I have successfully made ReVanced Manager work on Android 7.x!
+## Method 1. Using "ReVanced Manager builds for Android 6-7"
+I have successfully made ReVanced Manager work on Android 6 & 7!
 
-ReVanced Manager builds for Android 7  
-https://github.com/kitadai31/revanced-manager-android7
+ReVanced Manager builds for Android 6-7  
+https://github.com/kitadai31/revanced-manager-android6-7
 
-Using this modified version of ReVanced Manager, you can build YouTube ReVanced easily with your Android 7 device alone.
+Using this modified version of ReVanced Manager, you can build YouTube ReVanced easily with your A6/7 device alone.
 
-> (Added 2023/04/21)  
-It turns out that Manager doesn't work on Android 6.0. I'm sorry.  
-If you are using Android 6.0, please use other build method.
+> [For Android 6.0] (Added 2023/05/16)  
+Previously this Manager didn't work properly on Android 6.0, but I have found a way to make it work!  
+When running Manager on A6.0, please exclude **`Overlay Buttons`** patch.
+>
+> If you want the overlay buttons feature, please use another build method.
 
 ### Procedure
 
@@ -39,7 +41,7 @@ After selected APK, make sure it is displayed like this.
 
 8. Open [Select patches]
 
-9. Tap **[Recommended]** button at first. Then customize if you want.
+9. Tap **[Default]** button at first. Then customize if you want.
 
 10. Tap [Patch] button.
 
