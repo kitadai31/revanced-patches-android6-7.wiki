@@ -1,9 +1,5 @@
 <p align="center"><a href="https://github.com/kitadai31/revanced-patches-android6-7#readme">English</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>日　本　語</b></p>
 
-(Android6.0でクラッシュする不具合は2.160.3で修正されました。)
-
----
-
 # YouTube ReVanced for Android 6.0-7.1
 Android 6.0～7.1ユーザー向けの、YouTube 17.34.36用の非公式のYouTube ReVancedです。  
 inotia00氏の ReVanced Extended の [v2.160.1](https://github.com/inotia00/revanced-patches/releases/tag/v2.160.1) に基づいています。
@@ -15,10 +11,10 @@ Android6～7で使える最後のYouTubeアプリは**17.34.36**ですが、最�
 そこで私は、YouTube 17.34.36のためにRVXの2.160.1をフォークし、非公式の別の(Yet another)パッチを公開しました。  
 2.160.1の一部の問題を修正し、新しいバージョンから一部の機能(protobuf-spoofなど)をバックポートしています。
 
-さらに、私はReVanced ManagerをAndroid7.xで動作させることに成功しました。(Android6.0は無理です)  
-そのため、Android7でもTermux要らずで普通のReVancedと同じくらい簡単にビルドできます！  
+さらに、私はReVanced ManagerをAndroid6~7で動作させることに成功しました。  
+そのため、泥6/7でもTermux要らずで普通のReVancedと同じくらい簡単にビルドできます！  
 https://github.com/kitadai31/revanced-manager-android6-7  
-(Android6.0の方は他の方法でビルドできます。)
+(ただし、泥6だと `overlay-buttons` パッチが適用できません。ですが他の方法でビルドすれば泥6でもオーバーレイボタン使えます。)
 
 > ただし、安定性や性能の問題から、他に新しい端末を持っている方はそちらでパッチをした方がいいかもしれません。
 >
