@@ -6,3 +6,5 @@ Spoofing version examples:
 17.06.34 = Restore \"Sort by oldest\" feature, Hide bottom tabs while watching shorts  (Side effect: RYD is not available)  
 16.08.35 = Restore explore tab  
 16.01.35 = Restore old shorts player
+
+In the app settings, the YouTube version will be marked as this version.
