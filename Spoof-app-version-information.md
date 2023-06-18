@@ -27,3 +27,8 @@ Restore old shorts player
 
 ## Notes
 In the app settings, the YouTube version will be marked as the spoofed version.
+
+This will change the appearance of the app, but unknown side effects may occur.  
+This setting will not be reflected immediately. Please restart the app several times.  
+Sometimes, it takes hours to receive new UI from server.  
+To reset the layout immediately, please clear the app data or log out.
