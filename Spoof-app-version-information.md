@@ -29,9 +29,22 @@ Restore explore tab
 Restore old shorts player
 
 ## Notes
-In the app settings, the YouTube version will be marked as the spoofed version.
+In the app settings, the app version will be marked as the spoofed version.
 
 This will change the appearance of the app, but unknown side effects may occur.  
 This setting will not be reflected immediately. Please restart the app several times.  
 Sometimes, it takes hours to receive new UI from server.  
 To reset the layout immediately, please clear the app data or log out.
+
+## Tips
+#### • How to reflect version spoofing immediately:
+
+1. Turn on the airplane mode
+2. Clear the app data
+3. Open YT ReVanced
+4. Set the spoof app version settings
+5. Exit the app
+6. Turn off the airplane mode
+7. Open the app
+8. Exit the app (because the YouTube app does not work properly when the first launch)
+9. Open the app again
