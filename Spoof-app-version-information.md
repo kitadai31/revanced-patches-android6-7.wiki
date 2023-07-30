@@ -22,6 +22,9 @@ Restore old button container design
 
 (Side effect: RYD is not available)
 
+### • 16.42.38
+Fix infinite buffering problem at 1:09
+
 ### • 16.09.35
 Restore explore tab
 
