@@ -56,9 +56,8 @@ If your device is high-spec, this is much faster than building on old device.
 The procedure is the same as Method 1.  
 After patch is completed, tap "Export APK" or "Share APK" in 3-dots menu and transfer it to your A6/7 device.
 
-**※ Compatible ReVanced Manager: v1.2.0 (As of May 26)**  
-https://github.com/revanced/revanced-manager/releases/tag/v1.2.0  
-**Do not use v1.3.0!**
+※ Compatible ReVanced Manager: latest (As of August 5)
+https://github.com/revanced/revanced-manager/releases/latest
 
 ## Method 3. Using Revancify (Android)
 Revancify is a TUI wrapper for Revanced CLI developed by decipher3114.  
