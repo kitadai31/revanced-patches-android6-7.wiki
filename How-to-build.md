@@ -82,6 +82,8 @@ Change source settings as this image.
 
 <img src="https://user-images.githubusercontent.com/90122968/231650396-1011905f-5594-47d1-8413-ea33682ee9ae.png" width="360">
 
+※ Inotia's "RVX Builder" is not compatible with this patch. Use Reis's ReVanced Builder!
+
 ## Method 5. Using ReVanced CLI (PC)
 https://github.com/revanced/revanced-cli
 
