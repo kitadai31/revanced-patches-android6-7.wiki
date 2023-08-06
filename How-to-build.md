@@ -4,15 +4,15 @@ I have successfully made ReVanced Manager work on Android 6 & 7!
 ReVanced Manager builds for Android 6-7  
 https://github.com/kitadai31/revanced-manager-android6-7
 
-Using this modified version of ReVanced Manager, you can build YouTube ReVanced easily with your A6/7 device alone.
+Using this modified version of ReVanced Manager, you can build YouTube ReVanced easily on your A6/7 device alone.
 
-> [For Android 6.0] (Added 2023/05/16)  
-Previously this Manager didn't work properly on Android 6.0, but I have found a way to make it work!  
-When running Manager on A6.0, please exclude **`Overlay Buttons`** patch.
+> [For Android 6.0]   
+When running Manager on A6.0, please exclude **`Overlay Buttons`** patch.  
+This patch causes `(exit code = 1)` error while compiling resources.
 >
 > If you want the overlay buttons feature, please use another build method.
 
-### Procedure
+### Steps
 
 1. Download YouTube 17.34.36 APK from APKMirror. (Just download. DO NOT install it.)  
 https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtube-17-34-36-2-android-apk-download/
@@ -41,7 +41,7 @@ After selected APK, make sure it is displayed like this.
 
 8. Open [Select patches]
 
-9. Tap **[Default]** button at first. Then customize if you want.
+9. Tap **[Default]** button at first. Then customize the patches as you want.  
 
 10. Tap [Patch] button.
 
@@ -61,15 +61,18 @@ https://github.com/revanced/revanced-manager/releases/latest
 
 ## Method 3. Using Revancify (Android)
 Revancify is a TUI wrapper for Revanced CLI developed by decipher3114.  
-It's available on Android device.  
-It has supported our patches since 2023/04/20.
+It's available on Android device.
 
 https://github.com/decipher3114/Revancify
 
 It's much faster than ReVanced Manager.  
-On my A7.1 phone, Manager took 45 minutes to build, but Revancify took just 10 minutes!
+On my Android 7.1 phone, Manager took 45 minutes to build, but Revancify took just 10 minutes!
 
-Also, Revancify is easier than Manager because it has automatic APK download feature.
+(But it uses 1GB of storage (including Termux), though Manager takes only 100MB. This is disadvantage for poor storage devices.)
+
+Also, Revancify is easier than Manager because it has automatic APK download feature.  
+Revancify can edit patch options to change background color, app name, package name, etc.
+
 
 ## Method 4. Using ReVanced Builder (PC/Android)
 ReVanced Builder is GUI software to build ReVanced apps developed by reisxd.  
