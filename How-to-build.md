@@ -74,11 +74,13 @@ Also, Revancify is easier than Manager because it has automatic APK download fea
 Revancify can edit patch options to change background color, app name, package name, etc.
 
 
-## Method 4. Using ReVanced Builder (PC/Android)
-ReVanced Builder is GUI software to build ReVanced apps developed by reisxd.  
+## ~~Method 4. Using ReVanced Builder (PC/Android)~~
+~~ReVanced Builder is GUI software to build ReVanced apps developed by reisxd.~~
 
-(PC) https://github.com/reisxd/revanced-builder/releases/latest  
-(Android) https://github.com/reisxd/revanced-builder/wiki/How-to-use-revanced-builder-on-Android
+~~(PC) https://github.com/reisxd/revanced-builder/releases/latest~~  
+~~(Android) https://github.com/reisxd/revanced-builder/wiki/How-to-use-revanced-builder-on-Android~~
+
+**[Temporary unavailable! (2023/08/30)]**
 
 Change source settings as this image.
 
