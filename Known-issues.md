@@ -23,6 +23,6 @@ This is because my patches has not yet followed ReVanced's new naming convention
 You can export the APK from 3-dots menu, so this is not a problem.  
 (Android 6-7 Manager is not effected by this issue.)
 
-**• Hide braking news does not work** (2023/09/01)
+**• Hide braking news setting does not work** (2023/09/01)
 
-YouTube changes braking news component.
+YouTube changed braking news component.
