@@ -1,7 +1,15 @@
+## Contents
+
+- [Method 1. Using "ReVanced Manager builds for Android 6-7"](#method-1-using-revanced-manager-builds-for-android-6-7)
+- [Method 2. Using official ReVanced Manager on Android 8.0+ device](#method-2-using-official-revanced-manager-on-android-80-device)
+- [Method 3. Using Revancify (Android)](#method-3-using-revancify-android)
+- ~~Method 4. Using ReVanced Builder (PC/Android)~~
+- [Method 5. Using ReVanced CLI (PC)](#method-5-using-revanced-cli-pc)
+
 ## Method 1. Using "ReVanced Manager builds for Android 6-7"
 I have successfully made ReVanced Manager work on Android 6 & 7!
 
-ReVanced Manager builds for Android 6-7  
+ReVanced Manager builds for Android 6-7 by kitadai31  
 https://github.com/kitadai31/revanced-manager-android6-7
 
 Using this modified version of ReVanced Manager, you can build YouTube ReVanced easily on your A6/7 device alone.
@@ -92,5 +100,5 @@ Change source settings as this image.
 https://github.com/revanced/revanced-cli
 
 ```
-java -jar revanced-cli-2.20.1-all.jar -a youtube_17.34.36.apk -b revanced-patches-2.160.x.jar -m revanced-integrations-0.96.x.apk -c -o youtube_revanced_17.34.36.apk
+java -jar revanced-cli-3.1.1-all.jar patch youtube_17.34.36.apk -b revanced-patches-2.160.x.jar -m revanced-integrations-0.96.x.apk -p -o youtube_revanced_17.34.36.apk
 ```
