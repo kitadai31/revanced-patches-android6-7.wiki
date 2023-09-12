@@ -1,9 +1,11 @@
 ## Spoofing version examples:
 
-### • ~~18.05.40~~
-~~Enable new layout~~ (As of May 27, this causes endless loading in feed. Do not use!)
+### • 17.39.35
+Enable new layout
 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/9c65b287-44ea-43b1-afc2-849eb6ad710e" width="240">
+
+<sub>※ Spoofing to 17.40+ causes endless loading in feed.</sub>
 
 ### • 17.30.34
 Restore old button container design
@@ -45,7 +47,7 @@ To reset the layout immediately, please clear the app data or log out.
 1. Turn on the airplane mode
 2. Clear the app data
 3. Open YT ReVanced
-4. Set the spoof app version settings
+4. Set the spoof version
 5. Exit the app
 6. Turn off the airplane mode
 7. Open the app
