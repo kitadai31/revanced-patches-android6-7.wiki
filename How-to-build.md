@@ -3,7 +3,7 @@
 - [Method 1. Using "ReVanced Manager builds for Android 6-7"](#method-1-using-revanced-manager-builds-for-android-6-7)
 - [Method 2. Using official ReVanced Manager on Android 8.0+ device](#method-2-using-official-revanced-manager-on-android-80-device)
 - [Method 3. Using Revancify (Android)](#method-3-using-revancify-android)
-- ~~Method 4. Using ReVanced Builder (PC/Android)~~
+- [Method 4. Using RVX Builder (PC/Android)](#method-4-using-rvx-builder-pcandroid)
 - [Method 5. Using ReVanced CLI (PC)](#method-5-using-revanced-cli-pc)
 
 ## Method 1. Using "ReVanced Manager builds for Android 6-7"
@@ -73,32 +73,33 @@ It's available on Android device.
 
 https://github.com/decipher3114/Revancify
 
-It's much faster than ReVanced Manager.  
-On my Android 7.1 phone, Manager took 45 minutes to build, but Revancify took just 10 minutes!
+Advantages:
 
-(But it uses 1GB of storage (including Termux), though Manager takes only 100MB. This is disadvantage for poor storage devices.)
+- Patching time is faster than ReVanced Manager
+- Edit patch options (customize package name, app name, background color, ...)
+- User-friendly process (Automatically download apk, auto save patched apk, ...)
+- Reduce APK size (only leave arm64 native binary by --rip-lib)
+- less errors
 
-Also, Revancify is easier than Manager because it has automatic APK download feature.  
-Revancify can edit patch options to change background color, app name, package name, etc.
+Disadvantages:
 
+- it uses 1GB of storage (including Termux itself), though Manager takes only 100MB. This is painful for poor storage devices.
 
-## ~~Method 4. Using ReVanced Builder (PC/Android)~~
-~~ReVanced Builder is GUI software to build ReVanced apps developed by reisxd.~~
+## Method 4. Using RVX Builder (PC/Android)
+RVX Builder is a GUI software to build ReVanced apps. Originally developed by reisxd, and forked by inotia00.
 
-~~(PC) https://github.com/reisxd/revanced-builder/releases/latest~~  
-~~(Android) https://github.com/reisxd/revanced-builder/wiki/How-to-use-revanced-builder-on-Android~~
-
-**[Temporary unavailable! (2023/08/30)]**
+(PC) https://github.com/inotia00/rvx-builder/releases/latest  
+(Android) https://github.com/inotia00/rvx-builder/wiki/How-to-use-rvx-builder-on-Android
 
 Change source settings as this image.
 
-<img src="https://user-images.githubusercontent.com/90122968/231650396-1011905f-5594-47d1-8413-ea33682ee9ae.png" width="360">
+<img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/cb3a9223-65e7-4165-b8f5-ff84e23ba92a" width="360">
 
-※ Inotia's "RVX Builder" is not compatible with this patch. Use Reis's ReVanced Builder!
+※ Original Reis's ReVanced Builder is not compatible with the latest patches. Use RVX Builder!
 
 ## Method 5. Using ReVanced CLI (PC)
 https://github.com/revanced/revanced-cli
 
 ```
-java -jar revanced-cli-3.1.1-all.jar patch youtube_17.34.36.apk -b revanced-patches-2.160.x.jar -m revanced-integrations-0.96.x.apk -p -o youtube_revanced_17.34.36.apk
+java -jar revanced-cli-3.x.x-all.jar patch youtube_17.34.36.apk -b revanced-patches-2.160.x.jar -m revanced-integrations-0.96.x.apk -p -o youtube_revanced_17.34.36.apk
 ```
