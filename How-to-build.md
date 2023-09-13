@@ -14,11 +14,10 @@ https://github.com/kitadai31/revanced-manager-android6-7
 
 Using this modified version of ReVanced Manager, you can build YouTube ReVanced easily on your A6/7 device alone.
 
-> [For Android 6.0]   
-When running Manager on A6.0, please exclude **`Overlay Buttons`** patch.  
-This patch causes `(exit code = 1)` error while compiling resources.
->
-> If you want the overlay buttons feature, please use another build method.
+> [For previous Android 6.0 users]   
+`overlay-buttons` problem was solved.  
+No more causes `(exit code = 1)` error.  
+You can select it now.
 
 ### Steps
 
@@ -62,10 +61,10 @@ If you have other Android 8.0+ device, you can use official ReVanced Manager in 
 If your device is high-spec, this is much faster than building on old device.
 
 The procedure is the same as Method 1.  
-After patch is completed, tap "Export APK" or "Share APK" in 3-dots menu and transfer it to your A6/7 device.
+After patch is completed, tap apk save button on the bottom left and transfer the apk to your A6/7 device.
 
-※ Compatible ReVanced Manager: latest (As of August 5)  
-https://github.com/revanced/revanced-manager/releases/latest
+※ Compatible ReVanced Manager: latest (As of September 13, v1.9.5)  
+https://github.com/revanced/revanced-manager/releases
 
 ## Method 3. Using Revancify (Android)
 Revancify is a TUI wrapper for Revanced CLI developed by decipher3114.  
