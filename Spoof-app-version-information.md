@@ -53,3 +53,7 @@ To reset the layout immediately, please clear the app data or log out.
 7. Open the app
 8. Exit the app (because the YouTube app does not work properly when the first launch)
 9. Open the app again
+
+#### • Minor versions are actually ignored.
+
+All 17.06.00-17.06.99 are treated as the same.
