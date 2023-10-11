@@ -9,7 +9,7 @@
 
 ### Steps
 
-1. Download YouTube 17.34.36 APK and **install it.**
+1. Download YouTube 17.34.36 APK and **install it.**  
 https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtube-17-34-36-2-android-apk-download/
 2. Download ReVanced Manager for A6-7  
 https://github.com/kitadai31/revanced-manager-android6-7
@@ -67,15 +67,11 @@ Change source settings as this image.
 ## Method 5. Using ReVanced CLI (PC)
 https://github.com/revanced/revanced-cli
 
+- 📲 Install YouTube 17.34.36 apk on your device as normally
 
-1. Ensure that ADB is working
+- ⚡ Setup ADB
 
-   ```bash
-   adb shell exit
-   ```
-
-   Optionally, you can install the patched APK file on your device by mounting it on top of the original APK file. 
-   You will need root permissions for this. Check if you have root permissions by running the following command:
+1. Ensure that ADB is working and you have root permissions
 
    ```bash
    adb shell su -c exit
@@ -87,6 +83,16 @@ https://github.com/revanced/revanced-cli
    adb devices
    ```
 
-```
-java -jar revanced-cli-3.x.x-all.jar patch youtube_17.34.36.apk -b revanced-patches-2.160.x.jar -m revanced-integrations-0.96.x.apk -p -o youtube_revanced_17.34.36.apk
-```
+- 👾 Use ReVanced CLI to patch an APK file but install with root permissions
+
+  ```bash
+  java -jar revanced-cli-3.x.x-all.jar \
+   patch youtube_17.34.36.apk
+   -b revanced-patches-2.160.x.jar \
+   -e client-spoof \
+   -e microg-support \
+   -e spoof-player-parameters \
+   -o patched-output.apk \
+   --device-serial <device-serial> \
+   --mount
+  ```
