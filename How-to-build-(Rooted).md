@@ -64,7 +64,7 @@ Change source settings as this image.
 
 ※ Original Reis's ReVanced Builder is not compatible with the latest patches. Use RVX Builder!
 
-## Method 5. Using ReVanced CLI (PC)
+## Method 4. Using ReVanced CLI (PC)
 https://github.com/revanced/revanced-cli
 
 - 📲 Install YouTube 17.34.36 apk on your device as normally
@@ -89,6 +89,7 @@ https://github.com/revanced/revanced-cli
   java -jar revanced-cli-3.x.x-all.jar \
    patch youtube_17.34.36.apk
    -b revanced-patches-2.160.x.jar \
+   -m revanced-integrations-0.96.x.apk \
    -e client-spoof \
    -e microg-support \
    -e spoof-player-parameters \
