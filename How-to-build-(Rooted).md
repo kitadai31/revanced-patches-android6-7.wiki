@@ -1,3 +1,4 @@
+<!--
 ## Contents
 
 - [Method 1. Using "ReVanced Manager builds for Android 6-7"](#method-1-using-revanced-manager-builds-for-android-6-7)
@@ -29,9 +30,7 @@ https://github.com/kitadai31/revanced-manager-android6-7
 6. Open [Patcher]
 7. Tap [Select an application] and choose YouTube directly. (Don't tap [Storage] button)
 
-<!--
 <img src="https://user-images.githubusercontent.com/90122968/231641318-56b4bf51-b828-4ad3-b7fd-f59f8e14bb67.png" width="240"><br>
--->
 
 8. Open [Select patches]
 
@@ -97,3 +96,4 @@ https://github.com/revanced/revanced-cli
    --device-serial <device-serial> \
    --mount
   ```
+-->
