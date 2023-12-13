@@ -35,7 +35,7 @@ After patching is complete, I recommend saving the patched APK from [💾] butto
 Q. Patching failed with `(exit code = 135)` error while compiling resources.  
 A. Your device is ARMv7 (32bit), not supported.
 
-Q. After patched, while installing the patched APK, dialog suddenly disappear and install failed
+Q. After patched, while installing the patched APK, the installer dialog suddenly disappear and install failed.  
 A. The new patched apk may be conflicting with already installed version of RVX.   
 Save the patched APK -> close Manager -> uninstall installed RVX -> install saved new apk
 
