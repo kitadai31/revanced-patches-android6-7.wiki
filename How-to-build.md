@@ -1,70 +1,50 @@
 ## Contents
 
-- [Method 1. Using "ReVanced Manager builds for Android 6-7"](#method-1-using-revanced-manager-builds-for-android-6-7)
-- [Method 2. Using official ReVanced Manager on Android 8.0+ device](#method-2-using-official-revanced-manager-on-android-80-device)
+- [Method 1. Using "ReVanced Manager for Android 5-7" (Android)](#method-1-using-revanced-manager-for-android-5-7-android)
+- ~~Method 2. Using official ReVanced Manager on Android 8.0+ device~~
 - [Method 3. Using Revancify (Android)](#method-3-using-revancify-android)
 - [Method 4. Using RVX Builder (PC/Android)](#method-4-using-rvx-builder-pcandroid)
-- [Method 5. Using ReVanced CLI (PC)](#method-5-using-revanced-cli-pc)
+- [Method 5. Using auto-cli (PC)](#method-5-using-auto-cli-pc)
+- [Method 6. Using ReVanced CLI (PC)](#method-6-using-revanced-cli-pc)
 
-## Method 1. Using "ReVanced Manager builds for Android 6-7"
-I have successfully made ReVanced Manager work on Android 6 & 7!
+## Method 1. Using "ReVanced Manager for Android 5-7" (Android)
 
-ReVanced Manager builds for Android 6-7 by kitadai31  
-https://github.com/kitadai31/revanced-manager-android6-7
-
-Using this modified version of ReVanced Manager, you can build YouTube ReVanced easily on your A6/7 device alone.
-
-> [For previous Android 6.0 users]   
-`overlay-buttons` problem was solved.  
-No more causes `(exit code = 1)` error.  
-You can select it now.
+ReVanced Manager for Android 5-7 (fork)  
+https://github.com/kitadai31/revanced-manager-android5-7
 
 ### Steps
 
 1. Download YouTube 17.34.36 APK from APKMirror. (Just download. DO NOT install it.)  
 https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtube-17-34-36-2-android-apk-download/
-2. Download ReVanced Manager
-3. Open [Settings] > [Sources]
-4. Change three items
-
-| Setting | value |
-| ---- |---- |
-| Patches organization | kitadai31 |
-| Patches source | revanced-patches-android6-7 |
-| Integrations organization | kitadai31 |
-| Integrations source | *(no change)* |
-
-<img src="https://user-images.githubusercontent.com/90122968/230283820-dd55a454-6267-43dc-a6c0-eb1b6f5f4e15.png" width="240"><br>
-
-5. **Restart Manager (important)**
-6. Open [Patcher]
-7. Tap [Storage] button and choose the APK which you downloaded in step 1.
+2. Download ReVanced Manager for Android 5-7
+3. Open [Patcher] tab
+4. Open [Select an application]
+5. Tap [Storage] button and choose the APK which you downloaded in step 1.
 
 <img src="https://user-images.githubusercontent.com/90122968/231641318-56b4bf51-b828-4ad3-b7fd-f59f8e14bb67.png" width="240"><br>
 
 After selected APK, make sure it is displayed like this.
 
 <img src="https://user-images.githubusercontent.com/90122968/232420305-6822b17c-0adc-470e-9d99-457463909d32.png" width="240"><br>
+6. Tap [Patch] button.
 
-8. Open [Select patches]
+After patching is complete, I recommend saving the patched APK from [💾] button.
 
-9. Tap **[Default]** button at first. Then customize the patches as you want.  
+### Troubleshooting
 
-10. Tap [Patch] button.
+Q. Patching failed with `(exit code = 135)` error while compiling resources.  
+A. Your device is ARMv7 (32bit), not supported.
 
-cf. https://github.com/inotia00/revanced-documentation/wiki/Method-3.-Using-official-ReVanced-Manager-(Android)
+Q. After patched, while installing the patched APK, dialog suddenly disappear and install failed
+A. The new patched apk may be conflicting with already installed version of RVX.   
+Save the patched APK -> close Manager -> uninstall installed RVX -> install saved new apk
 
-> If you got `(exit code = 135)` error while patching, your device is ARMv7 (32bit) and not supported.
+## ~~Method 2. Using official ReVanced Manager on Android 8.0+ device~~
+Deprecated.  
+Because my patch is not compatible with the latest official ReVanced Manager. (v1.9.5 was the last compatible version)
 
-## Method 2. Using official ReVanced Manager on Android 8.0+ device
-If you have other Android 8.0+ device, you can use official ReVanced Manager in order to build ReVanced for Android 6 or 7.  
-If your device is high-spec, this is much faster than building on old device.
-
-The procedure is the same as Method 1.  
-After patch is completed, tap apk save button on the bottom left and transfer the apk to your A6/7 device.
-
-※ Compatible ReVanced Manager: latest (As of September 13, v1.9.5)  
-https://github.com/revanced/revanced-manager/releases
+Please use the A5-7 fork manager regardless of whether the device used for patching is below Android 8.0.  
+You can install the fork manager coexist with official manager.
 
 ## Method 3. Using Revancify (Android)
 Revancify is a TUI wrapper for Revanced CLI developed by decipher3114.  
@@ -75,7 +55,6 @@ https://github.com/decipher3114/Revancify
 Advantages:
 
 - Patching time is faster than ReVanced Manager
-- Edit patch options (customize package name, app name, background color, ...)
 - User-friendly process (Automatically download apk, auto save patched apk, ...)
 - Reduce APK size (only leave arm64 native binary by --rip-lib)
 - less errors
@@ -96,8 +75,24 @@ Change source settings as this image.
 
 ※ Original Reis's ReVanced Builder is not compatible with the latest patches. Use RVX Builder!
 
-## Method 5. Using ReVanced CLI (PC)
+## Method 5. Using auto-cli (PC)
+A bat file to run ReVanced CLI easily.
+
+ReVanced CLI Automation  
+https://github.com/taku-nm/auto-cli
+
+## Method 6. Using ReVanced CLI (PC)
 https://github.com/revanced/revanced-cli
+
+Download these:
+
+https://github.com/kitadai31/revanced-patches-android6-7/releases  
+https://github.com/kitadai31/revanced-integrations/releases  
+https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtube-17-34-36-2-android-apk-download/
+
+※ Check the compatible revanced-cli version at revanced-patches release note. (v3.1.1)
+
+Then, run the command like this:
 
 ```
 java -jar revanced-cli-3.x.x-all.jar patch youtube_17.34.36.apk -b revanced-patches-2.160.x.jar -m revanced-integrations-0.96.x.apk -p -o youtube_revanced_17.34.36.apk
