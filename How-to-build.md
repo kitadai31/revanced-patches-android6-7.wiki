@@ -33,7 +33,8 @@ After patching is complete, I recommend saving the patched APK from [💾] butto
 ### Troubleshooting
 
 Q. Patching failed with `(exit code = 135)` error while compiling resources.  
-A. Your device is ARMv7 (32bit), not supported.
+A. Your device is ARMv7 (32bit), not supported.  
+Use other device to patch, then send APK to that device.
 
 Q. After patched, while installing the patched APK, the installer dialog suddenly disappear and install failed.  
 A. The new patched apk may be conflicting with already installed version of RVX.   
@@ -74,6 +75,12 @@ Change source settings as this image.
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/cb3a9223-65e7-4165-b8f5-ff84e23ba92a" width="360">
 
 ※ Original Reis's ReVanced Builder is not compatible with the latest patches. Use RVX Builder!
+
+In RVX Builder, in patches selection, [Select All] button means "Select all default patches".  
+So you should click this button at first.
+
+<img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/e3bd2cd1-2bf3-4dec-9755-010fbfcfefb6" width="360">
+
 
 ## Method 5. Using auto-cli (PC)
 A bat file to run ReVanced CLI easily.
