@@ -51,7 +51,7 @@ To reset the layout immediately, please clear the app data or log out.
 5. Exit the app
 6. Turn off the airplane mode
 7. Open the app
-8. Exit the app (because the YouTube app does not work properly when the first launch)
+8. Wait 10 seconds and exit the app (because the YouTube app does not work properly when the first launch)
 9. Open the app again
 
 #### • Minor versions are actually ignored.
