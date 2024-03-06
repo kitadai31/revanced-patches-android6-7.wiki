@@ -56,13 +56,12 @@ https://github.com/decipher3114/Revancify
 Advantages:
 
 - Patching time is faster than ReVanced Manager
-- User-friendly process (Automatically download apk, auto save patched apk, ...)
-- Reduce APK size (only leave arm64 native binary by --rip-lib)
+- User-friendly process (Auto download apk, auto save patched apk, ...)
 - less errors
 
 Disadvantages:
 
-- it uses 1GB of storage (including Termux itself), though Manager takes only 100MB. This is painful for poor storage devices.
+- it uses 1GB of storage (including Termux itself). Manager takes only 100MB.
 
 ## Method 4. Using RVX Builder (PC/Android)
 RVX Builder is a GUI software to build ReVanced apps. Originally developed by reisxd, and forked by inotia00.
@@ -72,7 +71,11 @@ RVX Builder is a GUI software to build ReVanced apps. Originally developed by re
 
 Change source settings as this image.
 
-<img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/cb3a9223-65e7-4165-b8f5-ff84e23ba92a" width="360">
+<img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/3801cf29-1fe4-427f-ac39-5a0bc218a206" width="360">
+
+> 2024-03-07
+This settings image was incorrect and has been corrected.  
+You will also need to change the Patches Source. Sorry!
 
 ※ Original Reis's ReVanced Builder is not compatible with the latest patches. Use RVX Builder!
 
