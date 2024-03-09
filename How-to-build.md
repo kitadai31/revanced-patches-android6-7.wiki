@@ -32,7 +32,7 @@ After patching is complete, I recommend saving the patched APK from [💾] butto
 
 ### Troubleshooting
 
-Q. Patching failed with `(exit code = 135)` error while compiling resources.  
+Q. Patching failed with `(exit code = 135)` or `(exit code = 7)` error while compiling resources.  
 A. Your device is ARMv7 (32bit), not supported.  
 Use other device to patch, then send APK to that device.
 
