@@ -1,37 +1,23 @@
 ## Spoofing version examples:
 
 ### • 17.39.35
-Enable new layout
+Enable new layout  
+Known issue: App crashes when open the video description which contains YouTube links
 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/9c65b287-44ea-43b1-afc2-849eb6ad710e" width="240">
 
-<sub>※ Spoofing to 17.40+ causes endless loading in feed.</sub>
+### • Can I spoof to 17.40.xx+ ?
+Spoofing to 17.40+ causes endless loading in feed.
 
-### • 17.30.34
-Restore old button container design
+However, once you spoof to 17.39.35 and load the new layout, you can spoof to 17.40+.  
+But spoofing to newer versions is buggy, so no point.
 
-<img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/81b893fb-3699-4757-b096-af565803468e" width="720">
+### • Is there an older version to spoof?
+No.  
+In March 2024, YouTube ended support for 16.01.xx-17.32.xx completely.  
+The current minimum version is 17.33.42, which is no different from 17.34.36.
 
-
-### • 17.06.34
-
-- Hide bottom navigation tabs while watching shorts (Reduces video cropping at the top and bottom)
-<img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/2aa6f636-7a69-4fb1-b57e-29531a570983" width="640">
-
-- Videos, Shorts, and Live are displayed in one [VIDEOS] tab in channel page
-
-- Shorts are played as normal videos when open from the watch history
-
-(Side effect: RYD is not available)
-
-### • 16.42.38
-Fix infinite buffering problem at 1:09
-
-### • 16.09.35
-Restore explore tab
-
-### • 16.03.35
-Restore old shorts player
+[Old information](https://github.com/kitadai31/revanced-patches-android6-7/wiki/Spoof-app-version-information/4967b2c584e241bdebae2ab2532132b9377f4d3a)
 
 ## Notes
 In the app settings, the app version will be marked as the spoofed version.
