@@ -15,7 +15,7 @@ But spoofing to newer versions is buggy, so no point.
 ### • Is there an older version to spoof?
 No.  
 In March 2024, YouTube ended support for 16.01.xx-17.32.xx completely.  
-The current minimum version is 17.33.42, which is no different from 17.34.36.
+The current minimum version is 17.33.xx, which is no different from 17.34.36.
 
 [Old information](https://github.com/kitadai31/revanced-patches-android6-7/wiki/Spoof-app-version-information/4967b2c584e241bdebae2ab2532132b9377f4d3a)
 
