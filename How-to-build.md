@@ -79,11 +79,12 @@ You will also need to change the Patches Source. Sorry!
 
 ※ Original Reis's ReVanced Builder is not compatible with the latest patches. Use RVX Builder!
 
+<!--
 In RVX Builder, in patches selection, [Select All] button means "Select all default patches".  
 So you should click this button at first.
 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/e3bd2cd1-2bf3-4dec-9755-010fbfcfefb6" width="360">
-
+-->
 
 ## Method 5. Using auto-cli (PC)
 A bat file to run ReVanced CLI easily.
