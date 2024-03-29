@@ -94,7 +94,8 @@ So you should click this button at first.
 A bat file to run ReVanced CLI easily.
 
 ReVanced CLI Automation  
-https://github.com/taku-nm/auto-cli
+~~https://github.com/taku-nm/auto-cli~~ it isn't updated yet
+Use 4 or 6 instead for now
 
 ## Method 6. Using ReVanced CLI (PC)
 https://github.com/revanced/revanced-cli
