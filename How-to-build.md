@@ -7,6 +7,10 @@
 - [Method 5. Using auto-cli (PC)](#method-5-using-auto-cli-pc)
 - [Method 6. Using ReVanced CLI (PC)](#method-6-using-revanced-cli-pc)
 
+## Before building
+Install ReVanced GmsCore for non-root users. [Details](https://github.com/kitadai31/revanced-patches-android6-7/releases/tag/v2.160.9)
+
+
 ## Method 1. Using "ReVanced Manager for Android 5-7" (Android)
 
 ReVanced Manager for Android 5-7 (fork)  
