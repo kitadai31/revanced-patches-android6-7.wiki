@@ -1,4 +1,4 @@
-If you are rooted, you can use the "Mount" install method.
+If you are rooted, you can use the "Mount" install method.  
 This can avoid all Google's ReVanced detections.
 
 You must exclude "client-spoof" and "microg-support" patch for Mount install.
@@ -14,6 +14,13 @@ You must exclude "client-spoof" and "microg-support" patch for Mount install.
 
 ### Revancify and RVX Builder
 It is easy. Just use it.
+
+### After mount installed
+You have to detach YouTube from Play Store updates. (Play store brakes mounted apps)
+
+Use one of these.  
+https://github.com/j-hc/zygisk-detach  
+https://github.com/Xposed-Modules-Repo/ru.mike.updatelocker
 
 <!--
 ## Contents
