@@ -77,10 +77,6 @@ Change source settings as this image.
 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/3801cf29-1fe4-427f-ac39-5a0bc218a206" width="360">
 
-> 2024-03-07  
-This settings image was incorrect and has been corrected.  
-You will also need to change the Patches Source. Sorry!
-
 ※ Original Reis's ReVanced Builder is not compatible with the latest patches. Use RVX Builder!
 
 <!--
