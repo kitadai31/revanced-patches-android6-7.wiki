@@ -7,10 +7,8 @@ Known issue: App crashes when open the video description which contains YouTube 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/9c65b287-44ea-43b1-afc2-849eb6ad710e" width="240">
 
 ### • Can I spoof to 17.40.xx+ ?
+No.  
 Spoofing to 17.40+ causes endless loading in feed.
-
-However, once you spoof to 17.39.35 and load the new layout, you can spoof to 17.40+.  
-But spoofing to newer versions is buggy, so no point.
 
 ### • Is there an older version to spoof?
 No.  
