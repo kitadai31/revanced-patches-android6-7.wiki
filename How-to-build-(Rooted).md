@@ -1,7 +1,7 @@
 If you are rooted, you can use the "Mount" install method.  
 This can avoid all Google's ReVanced detections.
 
-You must exclude "client-spoof" and "microg-support" patch for Mount install.
+You must exclude "spoof-client" and "microg-support" patch for Mount install.
 
 ### ReVanced Manager for Android 6-7
 
