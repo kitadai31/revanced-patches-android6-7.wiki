@@ -1,7 +1,10 @@
 If you are rooted, you can use the "Mount" install method.  
-This can avoid all Google's ReVanced detections.
+This method can avoid all Google's ReVanced detections.
 
-You must exclude "spoof-client" and "microg-support" patch for Mount install.
+You must exclude the following patches for Mount install:
+
+- `spoof-client`
+- `microg-support`
 
 ### ReVanced Manager for Android 6-7
 
@@ -15,6 +18,10 @@ You must exclude "spoof-client" and "microg-support" patch for Mount install.
 ### Revancify and RVX Builder
 It is easy. Just use it.  
 If you are using RVX Builder on PC, connect device with ADB before launch RVX Builder.
+
+### ReVanced CLI
+connect with ADB before use CLI, then patch with `--mount` option  
+use `-e` to exclude patches
 
 ## After mount installed
 You have to detach YouTube from Play Store updates. (Play store brakes mounted apps)
