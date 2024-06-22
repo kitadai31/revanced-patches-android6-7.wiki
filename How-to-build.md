@@ -1,5 +1,3 @@
-Patching methods for non-root devices.
-
 ## Contents
 
 - [Method 1. Using "ReVanced Manager for Android 5-7" (Android)](#method-1-using-revanced-manager-for-android-5-7-android)
@@ -8,6 +6,7 @@ Patching methods for non-root devices.
 - [Method 4. Using RVX Builder (PC/Android)](#method-4-using-rvx-builder-pcandroid)
 - [Method 5. Using auto-cli (PC)](#method-5-using-auto-cli-pc)
 - [Method 6. Using ReVanced CLI (PC)](#method-6-using-revanced-cli-pc)
+- [Rooted](#rooted)
 
 ## Before building
 Install ReVanced GmsCore for non-root users. [Details](https://github.com/kitadai31/revanced-patches-android6-7/releases/tag/v2.160.9)
@@ -114,6 +113,5 @@ Then, run the command like this:
 java -jar revanced-cli-3.x.x-all.jar patch youtube_17.34.36.apk -b revanced-patches-2.160.x.jar -m revanced-integrations-0.96.x.apk -p -o youtube_revanced_17.34.36.apk
 ```
 
-# Is your device rooted?
-Refer to this page:  
-[How to build (Rooted)](https://github.com/kitadai31/revanced-patches-android6-7/wiki/How-to-build-(Rooted))
+## Rooted
+Are you using a rooted phone? [How to build (Rooted)](https://github.com/kitadai31/revanced-patches-android6-7/wiki/How-to-build-(Rooted))
