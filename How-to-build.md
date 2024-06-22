@@ -97,10 +97,10 @@ https://github.com/taku-nm/auto-cli
 
 ## Method 6. Using ReVanced CLI (PC)
 
-Please use a fork version for my patches. (It fixed some issues.)
-
 ReVanced CLI (fork)  
 https://github.com/kitadai31/revanced-cli
+
+This fork is recommended for my patches. (It fixed some issues.)
 
 Download these:
 
