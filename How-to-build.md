@@ -1,3 +1,5 @@
+Patching methods for non-root devices.
+
 ## Contents
 
 - [Method 1. Using "ReVanced Manager for Android 5-7" (Android)](#method-1-using-revanced-manager-for-android-5-7-android)
@@ -49,6 +51,8 @@ Deprecated.
 Because my patch is not compatible with the latest official ReVanced Manager. (v1.9.5 was the last compatible version)
 
 Please use the A5-7 fork manager regardless of whether the device used for patching is below Android 8.0.  
+"ReVanced Manager for Android 5-7" supports the latest Android versions.
+
 You can install the fork manager coexist with official manager.
 
 ## Method 3. Using Revancify (Android)
@@ -90,22 +94,26 @@ So you should click this button at first.
 A bat file to run ReVanced CLI easily.
 
 ReVanced CLI Automation  
-~~https://github.com/taku-nm/auto-cli~~ it isn't updated yet
-Use 4 or 6 instead for now
+https://github.com/taku-nm/auto-cli
 
 ## Method 6. Using ReVanced CLI (PC)
-https://github.com/revanced/revanced-cli
+
+Please use a fork version for my patches. (It fixed some issues.)
+https://github.com/kitadai31/revanced-cli
 
 Download these:
 
+https://github.com/kitadai31/revanced-cli/releases
 https://github.com/kitadai31/revanced-patches-android6-7/releases  
 https://github.com/kitadai31/revanced-integrations/releases  
 https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtube-17-34-36-2-android-apk-download/
-
-※ Check the compatible revanced-cli version at revanced-patches release note. (v3.1.1)
 
 Then, run the command like this:
 
 ```
 java -jar revanced-cli-3.x.x-all.jar patch youtube_17.34.36.apk -b revanced-patches-2.160.x.jar -m revanced-integrations-0.96.x.apk -p -o youtube_revanced_17.34.36.apk
 ```
+
+# Is your device rooted?
+Refer to this page:  
+[How to build (Rooted)](https://github.com/kitadai31/revanced-patches-android6-7/wiki/How-to-build-(Rooted))
