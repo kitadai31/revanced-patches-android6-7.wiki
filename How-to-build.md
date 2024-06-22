@@ -104,7 +104,7 @@ https://github.com/kitadai31/revanced-cli
 
 Download these:
 
-https://github.com/kitadai31/revanced-cli/releases
+https://github.com/kitadai31/revanced-cli/releases  
 https://github.com/kitadai31/revanced-patches-android6-7/releases  
 https://github.com/kitadai31/revanced-integrations/releases  
 https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtube-17-34-36-2-android-apk-download/
