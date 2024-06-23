@@ -116,4 +116,4 @@ java -jar revanced-cli-3.x.x-all.jar patch youtube_17.34.36.apk -b revanced-patc
 ```
 
 ## Rooted
-Are you using a rooted phone? [How to build (Rooted)](https://github.com/kitadai31/revanced-patches-android6-7/wiki/How-to-build-(Rooted))
+If you are using a rooted device: [How to build (Rooted)](https://github.com/kitadai31/revanced-patches-android6-7/wiki/How-to-build-(Rooted))
