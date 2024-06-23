@@ -15,15 +15,19 @@ You must exclude the following patches for Mount install:
 5. Exclude two patches
 6. Patch
 
+However, Manager A5-7 uses old mount script.  
+It may causes unmounting problem after reboot device.  
+If you have problem, try Revancify.
+
 ### Revancify and RVX Builder
 It is easy. Just use it.  
-If you are using RVX Builder on PC, connect device with ADB before launch RVX Builder.
+If you are using RVX Builder on PC, connect the device with ADB before launch RVX Builder.
 
 ### ReVanced CLI
-connect with ADB before use CLI, then patch with `--mount` option  
-use `-e` to exclude patches
+connect with ADB before use CLI (run "adb devices"), then patch with `--mount` option  
+use `-e` to exclude two patches
 
-## After mount installed
+## After mount installed:
 You have to detach YouTube from Play Store updates. (Play store brakes mounted apps)
 
 Use one of these.  
