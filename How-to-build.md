@@ -37,9 +37,8 @@ After patching is complete, I recommend saving the patched APK from [💾] butto
 
 ### Troubleshooting
 
-Q. Patching failed with `(exit code = 135)` or `(exit code = 7)` error while compiling resources.  
-A. Your device is ARMv7 (32bit), not supported.  
-Use other device to patch, then send APK to that device.
+Q. Can I patch on ARMv7 (32bit) devices?  
+A. Yes.  Since v1.17.5, ARMv7 is supported.
 
 Q. After patched, while installing the patched APK, the installer dialog suddenly disappear and install failed.  
 A. The new patched apk may be conflicting with already installed version of RVX.   
@@ -49,10 +48,11 @@ Save the patched APK -> close Manager -> uninstall installed RVX -> install save
 Deprecated.  
 Because my patch is not compatible with the latest official ReVanced Manager. (v1.9.5 was the last compatible version)
 
-Please use the A5-7 fork manager regardless of whether the device used for patching is below Android 8.0.  
-"ReVanced Manager for Android 5-7" supports the latest Android versions.
+Please use the Method 1 regardless of whether the device used for patching is below Android 8.0.  
+Our "ReVanced Manager for Android 5-7" supports the latest Android versions (even Android 15).
 
-You can install the fork manager coexist with official manager.
+Patching on newer devices is good option if the A6-7 device is low spec.  
+Patch fast on newer devices, and move the patched APK to your A6-7 device.
 
 ## Method 3. Using Revancify (Android)
 Revancify is a TUI wrapper for Revanced CLI developed by decipher3114.  
@@ -65,6 +65,7 @@ Advantages:
 - Patching time is faster than ReVanced Manager
 - User-friendly process (Auto download apk, auto save patched apk, ...)
 - less errors
+- Better rooted install support
 
 Disadvantages:
 
