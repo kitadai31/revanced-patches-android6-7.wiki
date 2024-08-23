@@ -39,5 +39,5 @@ https://github.com/Xposed-Modules-Repo/ru.mike.updatelocker
 If you faced a trouble, reset the mounting in this way.
 
 - remove all YouTube / YT Music related modules
-- remove directories: /data/adb/service.d, /data/adb/post-fs-data.d, /data/adb/revanced, /data/adb/vanced
+- remove directories: `/data/adb/service.d`, `/data/adb/post-fs-data.d`, `/data/adb/revanced`, `/data/adb/vanced`
 - reboot device
