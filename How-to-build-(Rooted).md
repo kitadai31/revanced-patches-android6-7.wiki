@@ -1,5 +1,6 @@
 If you are rooted, you can use the "Mount" install method.  
-This method can avoid all Google's ReVanced detections.
+This method can avoid all Google's ReVanced detections.  
+No MicroG needed.
 
 You must exclude the following patches for Mount install:
 
