@@ -93,7 +93,7 @@ So you should click this button at first.
 ## Method 5. Using auto-cli (PC)
 A bat file to run ReVanced CLI easily.
 
-ReVanced CLI Automation  
+auto-cli: ReVanced CLI Automation  
 https://github.com/taku-nm/auto-cli
 
 ## Method 6. Using ReVanced CLI (PC)
