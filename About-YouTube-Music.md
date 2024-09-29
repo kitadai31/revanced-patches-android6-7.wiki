@@ -5,8 +5,8 @@ https://github.com/inotia00/revanced-patches
 
 It works well on Android 5.0+.
 
-Since from RVX Patches [v.4.14.1](https://github.com/inotia00/revanced-patches/releases/tag/v4.14.1) (2024-09-29), YT Music `v6.20.51` (Final version for Android 5.0-6.0) is supported again.  
-So now Android 5.0-6.0 is supported for YT Music.
+Since from RVX Patches [v.4.14.1](https://github.com/inotia00/revanced-patches/releases/tag/v4.14.1) (2024-09-29), YT Music `v6.20.51` (Final version for Android 5.0-6.0) is supported by RVX again.  
+So RVX Music now supports Android 5.0-6.0.
 
 ## YouTube Music support status
 
