@@ -24,17 +24,19 @@ So, there are several ways.
 
 ### 1. Use RVX Manager on Android 8.0+ devices
 
-Use RVX Manager on Android 8.0+ devices to patch YT Music APK.
+Use RVX Manager on Android 8.0+ devices to patch YT Music APK (v6.20.51 or v6.42.55).
+
+https://github.com/inotia00/revanced-manager/releases
 
 Before start patching, turn off **"Require suggested app version"** from settings.  
 This is needed to select old supported versions APK such as `v6.20.51` or `v6.42.55`.
 
-After patching is completed, press the save [💾] button to save a apk, and move the APK to the target device.
+Then patch RVX to v6.20.51 or v6.42.55.
 
-https://github.com/inotia00/revanced-manager/releases
+After patching is completed, press the save [💾] button to save a apk, and move it to the target device.
 
 ### 2. Revancify or RVX Builder
-Termux supports Android 5.0+, so Revancify or RVX Builder are available on Android 5.0-7.1 devices directly.
+Termux supports Android 5.0+, so Revancify or RVX Builder are available on Android 5.0-7.1 devices.
 
 Revancify  
 https://github.com/decipher3114/Revancify
@@ -47,3 +49,6 @@ https://github.com/termux/termux-app/releases
 
 RVX Builder also supports PC, so patching on PC is an option.  
 https://github.com/inotia00/rvx-builder/releases/latest
+
+3. ReVanced CLI
+Of course, you can patch with revanced-cli manually.
