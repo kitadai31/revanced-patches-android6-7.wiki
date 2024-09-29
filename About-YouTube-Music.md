@@ -53,5 +53,5 @@ https://github.com/termux/termux-app/releases
 RVX Builder also supports PC, so patching on PC is an option.  
 https://github.com/inotia00/rvx-builder/releases/latest
 
-3. ReVanced CLI
+### 3. ReVanced CLI
 Of course, you can patch with revanced-cli manually.
