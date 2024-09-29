@@ -12,6 +12,8 @@ So RVX Music now supports Android 5.0-6.0.
 
 As of September 2024, the latest YouTube Music is supporting Android 8.0+.
 
+> **kitadai31/revanced-manager-android5-7 is not compatible with official RVX Patches!**
+
 Android 5.0-6.0 was supported up to **v6.20.51**.  
 Android 7.x was supported up to **v6.42.55**.
 
