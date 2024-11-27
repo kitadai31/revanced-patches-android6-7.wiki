@@ -1,10 +1,10 @@
 ## Spoofing version examples:
 
-### • 17.39.35
-Enable new layout  
-Known issue: App crashes when open the video description which contains YouTube links
+Currently, there is no useful versions.  
+The new design UI is already enabled for 17.34.36.  
+Old UI is not available.
 
-<img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/9c65b287-44ea-43b1-afc2-849eb6ad710e" width="240">
+17.33.42 - 17.39.35 are available, but all are the same as 17.34.36.
 
 ### • Can I spoof to 17.40.xx+ ?
 No.  
