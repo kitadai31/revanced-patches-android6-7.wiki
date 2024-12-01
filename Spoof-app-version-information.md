@@ -1,5 +1,3 @@
-## Spoofing version examples:
-
 Currently, there is no useful versions.  
 The new design UI is already enabled for 17.34.36.  
 Old UI is not available.
