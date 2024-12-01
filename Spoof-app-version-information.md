@@ -1,4 +1,4 @@
-Currently, there is no useful versions.  
+Currently, there is no useful spoof target versions.  
 The new design UI is already enabled for 17.34.36.  
 Old UI is not available.
 
