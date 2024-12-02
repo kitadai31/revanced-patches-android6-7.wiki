@@ -25,8 +25,9 @@ It is easy. Just use it.
 If you are using RVX Builder on PC, connect the device with ADB before launch RVX Builder.
 
 ### ReVanced CLI
-connect with ADB before use CLI (run "adb devices"), then patch with `--mount` option  
-use `-e` to exclude two patches
+First, install YouTube 17.34.36 apk on your device normally.  
+Connect with ADB before use CLI (run "adb devices"), then patch with `--mount` option  
+Use `-e` option to exclude the two patches
 
 ## After mount installed:
 You have to detach YouTube from Play Store updates. (Play store brakes mounted apps)
