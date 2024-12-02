@@ -4,7 +4,7 @@ No MicroG needed.
 
 You must exclude the following patches for Mount install:
 
-- `spoof-client`
+- `spoof-streaming-data`
 - `microg-support`
 
 ### ReVanced Manager for Android 6-7
