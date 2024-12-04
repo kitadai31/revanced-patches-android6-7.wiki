@@ -4,7 +4,7 @@
 - ~~Method 2. Using official ReVanced Manager on Android 8.0+ device~~
 - [Method 3. Using Revancify (Android)](#method-3-using-revancify-android)
 - [Method 4. Using RVX Builder (PC/Android)](#method-4-using-rvx-builder-pcandroid)
-- ~~[Method 5. Using auto-cli (PC)](#method-5-using-auto-cli-pc)~~
+- ~~Method 5. Using auto-cli (PC)~~
 - [Method 6. Using ReVanced CLI (PC)](#method-6-using-revanced-cli-pc)
 - [Rooted](#rooted)
 
