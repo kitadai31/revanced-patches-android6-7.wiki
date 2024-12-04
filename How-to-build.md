@@ -77,18 +77,16 @@ RVX Builder is a GUI software to build ReVanced apps. Originally developed by re
 (PC) https://github.com/inotia00/rvx-builder/releases/latest  
 (Android) https://github.com/inotia00/rvx-builder/wiki/How-to-use-rvx-builder-on-Android
 
-Change source settings as this image.
+Before press "Start Patching ->", Press the Settings button and change the source settings according to this image.
 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/3801cf29-1fe4-427f-ac39-5a0bc218a206" width="360">
 
 ※ Original Reis's ReVanced Builder is not compatible with the latest patches. Use RVX Builder!
 
-<!--
-In RVX Builder, in patches selection, [Select All] button means "Select all default patches".  
+In patches selection screen, [Select All] button means "Select all default patches".  
 So you should click this button at first.
 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/e3bd2cd1-2bf3-4dec-9755-010fbfcfefb6" width="360">
--->
 
 ## Method 5. Using auto-cli (PC)
 A bat file to run ReVanced CLI easily.
