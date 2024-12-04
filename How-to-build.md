@@ -77,7 +77,7 @@ RVX Builder is a GUI software to build ReVanced apps. Originally developed by re
 (PC) https://github.com/inotia00/rvx-builder/releases/latest  
 (Android) https://github.com/inotia00/rvx-builder/wiki/How-to-use-rvx-builder-on-Android
 
-Before press "Start Patching ->", Press the Settings button and change the source settings according to this image.
+Before press "Start Patching ->" button, Press the Settings button and change the source settings according to this image.
 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/3801cf29-1fe4-427f-ac39-5a0bc218a206" width="360">
 
