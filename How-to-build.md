@@ -4,7 +4,7 @@
 - ~~Method 2. Using official ReVanced Manager on Android 8.0+ device~~
 - [Method 3. Using Revancify (Android)](#method-3-using-revancify-android)
 - [Method 4. Using RVX Builder (PC/Android)](#method-4-using-rvx-builder-pcandroid)
-- [Method 5. Using auto-cli (PC)](#method-5-using-auto-cli-pc)
+- ~~[Method 5. Using auto-cli (PC)](#method-5-using-auto-cli-pc)~~
 - [Method 6. Using ReVanced CLI (PC)](#method-6-using-revanced-cli-pc)
 - [Rooted](#rooted)
 
@@ -33,7 +33,7 @@ After selected APK, make sure it is displayed like this.
 <img src="https://user-images.githubusercontent.com/90122968/232420305-6822b17c-0adc-470e-9d99-457463909d32.png" width="240"><br>
 6. Tap [Patch] button.
 
-After patching is complete, I recommend saving the patched APK from [💾] button.
+After patching is completed, I recommend saving the patched APK from [💾] button.
 
 ### Troubleshooting
 
@@ -51,8 +51,8 @@ Because my patch is not compatible with the latest official ReVanced Manager. (v
 Please use the Method 1 regardless of whether the device used for patching is below Android 8.0.  
 Our "ReVanced Manager for Android 5-7" supports the latest Android versions (even Android 15).
 
-Patching on newer devices is good option if the A6-7 device is low spec.  
-Patch fast on newer devices, and move the patched APK to your A6-7 device.
+Patching on newer devices is a good option if your A6-7 device is low-end.  
+Let's patch fast on newer devices, and move the patched APK to your A6-7 device.
 
 ## Method 3. Using Revancify (Android)
 Revancify is a TUI wrapper for Revanced CLI developed by decipher3114.  
@@ -88,11 +88,13 @@ So you should click this button at first.
 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/e3bd2cd1-2bf3-4dec-9755-010fbfcfefb6" width="360">
 
-## Method 5. Using auto-cli (PC)
-A bat file to run ReVanced CLI easily.
+## ~~Method 5. Using auto-cli (PC)~~
+~~A bat file to run ReVanced CLI easily.~~
 
-auto-cli: ReVanced CLI Automation  
-https://github.com/taku-nm/auto-cli
+~~auto-cli: ReVanced CLI Automation~~  
+~~https://github.com/taku-nm/auto-cli~~
+
+auto-cli was deprecated. For PC, Use RVX Builder instead.
 
 ## Method 6. Using ReVanced CLI (PC)
 
@@ -113,6 +115,8 @@ Then, run the command like this:
 ```
 java -jar revanced-cli-3.x.x-all.jar patch youtube_17.34.36.apk -b revanced-patches-2.160.x.jar -m revanced-integrations-0.96.x.apk -p -o youtube_revanced_17.34.36.apk
 ```
+
+See option `-h` for other available options.
 
 ## Rooted
 If you are using a rooted device: [How to build (Rooted)](https://github.com/kitadai31/revanced-patches-android6-7/wiki/How-to-build-(Rooted))
