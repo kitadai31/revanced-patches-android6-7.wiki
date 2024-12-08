@@ -2,7 +2,7 @@
 
 - [Method 1. Using "ReVanced Manager for Android 5-7" (Android)](#method-1-using-revanced-manager-for-android-5-7-android)
 - ~~Method 2. Using official ReVanced Manager on Android 8.0+ device~~
-- [Method 3. Using Revancify (Android)](#method-3-using-revancify-android)
+- ~~[Method 3. Using Revancify (Android)](#method-3-using-revancify-android)~~
 - [Method 4. Using RVX Builder (PC/Android)](#method-4-using-rvx-builder-pcandroid)
 - ~~Method 5. Using auto-cli (PC)~~
 - [Method 6. Using ReVanced CLI (PC)](#method-6-using-revanced-cli-pc)
@@ -55,10 +55,13 @@ Patching on newer devices is a good option if your A6-7 device is low-end.
 Let's patch fast on newer devices, and move the patched APK to your A6-7 device.
 
 ## Method 3. Using Revancify (Android)
-Revancify is a TUI wrapper for Revanced CLI developed by decipher3114.  
-It's available on Android device.
+~~Revancify is a TUI wrapper for Revanced CLI developed by decipher3114.~~  
+~~It's available on Android device.~~
 
-https://github.com/decipher3114/Revancify
+~~https://github.com/decipher3114/Revancify~~
+
+**Not compatible now!!!**  
+**Use RVX Builder instead!**
 
 Advantages:
 
