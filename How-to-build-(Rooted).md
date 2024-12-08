@@ -24,6 +24,8 @@ If you have problem, try Revancify.
 It is easy. Just use it.  
 If you are using RVX Builder on PC, connect the device with ADB before launch RVX Builder.
 
+(2024-12-08) Revancify is not compatible. Use RVX Builder instead.
+
 ### ReVanced CLI
 First, install YouTube 17.34.36 apk on your device normally.  
 Connect with ADB before use CLI (run "adb devices"), then patch with `--mount` option  
