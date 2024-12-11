@@ -27,7 +27,7 @@ So, there are several ways.
 
 ### 1. Use RVX Manager on Android 8.0+ devices
 
-Use RVX Manager on Android 8.0+ devices to patch YT Music APK (v6.20.51 or v6.42.55).
+Use RVX Manager on other Android 8.0+ devices to patch YT Music APK (v6.20.51 or v6.42.55).
 
 https://github.com/inotia00/revanced-manager/releases
 
