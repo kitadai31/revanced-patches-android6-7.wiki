@@ -60,31 +60,18 @@ Let's patch fast on newer devices, and move the patched APK to your A6-7 device.
 
 ~~https://github.com/decipher3114/Revancify~~
 
-**Not compatible now!!!**  
+**Not compatible with our patches now!!!**  
 **Use RVX Builder instead!**
-
-Advantages:
-
-- Patching time is faster than ReVanced Manager
-- User-friendly process (Auto download apk, auto save patched apk, ...)
-- less errors
-- Better rooted install support
-
-Disadvantages:
-
-- it uses 1GB of storage (including Termux itself). Manager takes only 100MB.
 
 ## Method 4. Using RVX Builder (PC/Android)
 RVX Builder is a GUI software to build ReVanced apps. Originally developed by reisxd, and forked by inotia00.
 
-(PC) https://github.com/inotia00/rvx-builder/releases/latest  
-(Android) https://github.com/inotia00/rvx-builder/wiki/How-to-use-rvx-builder-on-Android
+See "How to use" section of this page:  
+https://github.com/inotia00/rvx-builder
 
 Before press "Start Patching ->" button, Press the Settings button and change the source settings according to this image.
 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/3801cf29-1fe4-427f-ac39-5a0bc218a206" width="360">
-
-※ Original Reis's ReVanced Builder is not compatible with the latest patches. Use RVX Builder!
 
 In patches selection screen, [Select All] button means "Select all default patches".  
 So you should click this button at first.
@@ -100,6 +87,8 @@ So you should click this button at first.
 auto-cli was deprecated. For PC, Use RVX Builder instead.
 
 ## Method 6. Using ReVanced CLI (PC)
+
+The manual patching method on PC.
 
 ReVanced CLI (fork)  
 https://github.com/kitadai31/revanced-cli
