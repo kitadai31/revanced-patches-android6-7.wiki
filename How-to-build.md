@@ -1,27 +1,38 @@
+Last update: 2025-01-15 (Support Patches v5.x.x)
+
 ## Contents
 
-- [Method 1. Using "ReVanced Manager for Android 5-7" (Android)](#method-1-using-revanced-manager-for-android-5-7-android)
-- ~~Method 2. Using official ReVanced Manager on Android 8.0+ device~~
-- ~~[Method 3. Using Revancify (Android)](#method-3-using-revancify-android)~~
-- [Method 4. Using RVX Builder (PC/Android)](#method-4-using-rvx-builder-pcandroid)
-- ~~Method 5. Using auto-cli (PC)~~
-- [Method 6. Using ReVanced CLI (PC)](#method-6-using-revanced-cli-pc)
+- [Method 1. Using ReVanced Manager (Android)](#method-1-using-revanced-manager-android)
+- [Method 2. Using Revancify (Android)](#method-2-using-revancify-android)
+- [Method 3. Using RVX Builder (PC/Android)](#method-3-using-rvx-builder-pcandroid)
+- ~~[Method X. Using auto-cli (PC)](#method-x-using-auto-cli-pc)~~
+- [Method 4. Using ReVanced CLI (PC)](#method-4-using-revanced-cli-pc)
 - [Rooted](#rooted)
 
-## Before building
-Install ReVanced GmsCore for non-root users. [Details](https://github.com/kitadai31/revanced-patches-android6-7/releases/tag/v2.160.9)
+## Method 1. Using ReVanced Manager (Android)
 
+Any of these manager are available:
 
-## Method 1. Using "ReVanced Manager for Android 5-7" (Android)
+• ReVanced Manager (Android 8.0+)  
+https://github.com/ReVanced/revanced-manager/releases/latest
 
-ReVanced Manager for Android 5-7 (fork)  
-https://github.com/kitadai31/revanced-manager-android5-7
+• RVX Manager (Android 8.0+)  
+https://github.com/inotia00/revanced-manager/releases/latest
+
+• ~~ReVanced Manager for Android 5-7 (fork)~~  
+~~https://github.com/kitadai31/revanced-manager-android5-7~~  
+↑ This is Currently unavailable. See [this announcement](https://github.com/kitadai31/revanced-patches-android6-7/releases/tag/v5.2.1).  
+Please wait for update.  
+Using official/RVX Manager on other Android 8.0+ devices is an option.
 
 ### Steps
 
 1. Download YouTube 17.34.36 APK from APKMirror. (Just download. DO NOT install it.)  
 https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtube-17-34-36-2-android-apk-download/
-2. Download ReVanced Manager for Android 5-7
+2. Download and install ReVanced Manager
+3. (Only if you are not using kitadai31's fork manager) Open [Settings] tab and open [Alternative source] settings
+3. (Only if you are not using kitadai31's fork manager) Set `Patches organization` to `kitadai31` and `Patches source` to `revanced-patches-android6-7`
+3. (Only if you are not using kitadai31's fork manager) Wait several seconds for completing a patches download, then restart the app
 3. Open [Patcher] tab
 4. Open [Select an application]
 5. Tap [Storage] button and choose the APK which you downloaded in step 1.
@@ -78,7 +89,7 @@ So you should click this button at first.
 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/e3bd2cd1-2bf3-4dec-9755-010fbfcfefb6" width="360">
 
-## ~~Method 5. Using auto-cli (PC)~~
+## ~~Method X. Using auto-cli (PC)~~
 ~~A bat file to run ReVanced CLI easily.~~
 
 ~~auto-cli: ReVanced CLI Automation~~  
@@ -86,26 +97,27 @@ So you should click this button at first.
 
 auto-cli was deprecated. For PC, Use RVX Builder instead.
 
-## Method 6. Using ReVanced CLI (PC)
+## Method 4. Using ReVanced CLI (PC)
 
 The manual patching method on PC.
 
-ReVanced CLI (fork)  
-https://github.com/kitadai31/revanced-cli
+Use official or inotia00's ReVanced CLI.
 
-This fork is recommended for my patches. (It fixed some issues.)
+kitadai31 CLI fork is discontinued.
 
 Download these:
 
-https://github.com/kitadai31/revanced-cli/releases  
-https://github.com/kitadai31/revanced-patches-android6-7/releases  
-https://github.com/kitadai31/revanced-integrations/releases  
-https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtube-17-34-36-2-android-apk-download/
+- CLI
+- Patches .rvp file
+- YouTube APK (https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtube-17-34-36-2-android-apk-download/)
+
+※ At patches v5.2.1, migrated to revanced-patcher internal library v20+, so ReVanced Integrations is merged into Patches.  
+Integrations are no longer needed.
 
 Then, run the command like this:
 
 ```
-java -jar revanced-cli-3.x.x-all.jar patch youtube_17.34.36.apk -b revanced-patches-2.160.x.jar -m revanced-integrations-0.96.x.apk -p -o youtube_revanced_17.34.36.apk
+java -jar revanced-cli-5.x.x-all.jar patch youtube_17.34.36.apk -p patches-5.x.x.jar
 ```
 
 See option `-h` for other available options.
