@@ -70,12 +70,9 @@ RVX Builder is a GUI software to build ReVanced apps. Originally developed by re
 See "How to use" section of this page:  
 https://github.com/inotia00/rvx-builder
 
-Before press "Start Patching ->" button, Press the Settings button and change the source settings according to this image.
+Before press "Start Patching" button, Press the Settings button and change the source settings according to this image.
 
-**EDITED 2025-01-15: Don't change CLI**  
-and use cli v5 option
-
-<img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/3801cf29-1fe4-427f-ac39-5a0bc218a206" width="360">
+<img src="https://github.com/user-attachments/assets/9dd31650-e6e4-4369-a4ce-b18b1ef058a4" width="480">
 
 In patches selection screen, [Select All] button means "Select all default patches".  
 So you should click this button at first.
