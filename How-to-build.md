@@ -5,7 +5,7 @@ Last update 2025-01-15: Support Patches v5.x.x
 - [Method 1. Using ReVanced Manager (Android)](#method-1-using-revanced-manager-android)
 - [Method 2. Using Revancify (Android)](#method-2-using-revancify-android)
 - [Method 3. Using RVX Builder (PC/Android)](#method-3-using-rvx-builder-pcandroid)
-- ~~[Method X. Using auto-cli (PC)](#method-x-using-auto-cli-pc)~~
+- ~~Method X. Using auto-cli (PC)~~
 - [Method 4. Using ReVanced CLI (PC)](#method-4-using-revanced-cli-pc)
 - [Rooted](#rooted)
 
