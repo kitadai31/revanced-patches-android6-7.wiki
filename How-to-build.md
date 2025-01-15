@@ -72,6 +72,8 @@ https://github.com/inotia00/rvx-builder
 
 Before press "Start Patching ->" button, Press the Settings button and change the source settings according to this image.
 
+**EDITED 2025-01-15: Don't change CLI**
+
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/3801cf29-1fe4-427f-ac39-5a0bc218a206" width="360">
 
 In patches selection screen, [Select All] button means "Select all default patches".  
