@@ -22,8 +22,10 @@ https://github.com/inotia00/revanced-manager/releases/latest
 • ~~ReVanced Manager for Android 5-7 (fork)~~  
 ~~https://github.com/kitadai31/revanced-manager-android5-7~~  
 ↑ This is Currently unavailable. See [this announcement](https://github.com/kitadai31/revanced-patches-android6-7/releases/tag/v5.2.1).  
-Please wait for update.  
-Using official/RVX Manager on other Android 8.0+ devices is an option.
+Please wait for update.
+
+Using official/RVX Manager on other Android 8.0+ devices is an option.  
+Change alternative source to `kitadai31` and `revanced-patches-android6-7`, and patch on Android 8.0+, then save the patched apk, and move it to the Android 6-7 device.
 
 ### Steps
 
