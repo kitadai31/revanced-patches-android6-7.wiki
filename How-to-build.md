@@ -1,4 +1,4 @@
-Last update: 2025-01-15 (Support Patches v5.x.x)
+Last update 2025-01-15: Support Patches v5.x.x
 
 ## Contents
 
@@ -55,17 +55,7 @@ Q. After patched, while installing the patched APK, the installer dialog suddenl
 A. The new patched apk may be conflicting with already installed version of RVX.   
 Save the patched APK -> close Manager -> uninstall installed RVX -> install saved new apk
 
-## ~~Method 2. Using official ReVanced Manager on Android 8.0+ device~~
-Deprecated.  
-Because my patch is not compatible with the latest official ReVanced Manager. (v1.9.5 was the last compatible version)
-
-Please use the Method 1 regardless of whether the device used for patching is below Android 8.0.  
-Our "ReVanced Manager for Android 5-7" supports the latest Android versions (even Android 15).
-
-Patching on newer devices is a good option if your A6-7 device is low-end.  
-Let's patch fast on newer devices, and move the patched APK to your A6-7 device.
-
-## Method 3. Using Revancify (Android)
+## Method 2. Using Revancify (Android)
 ~~Revancify is a TUI wrapper for Revanced CLI developed by decipher3114.~~  
 ~~It's available on Android device.~~
 
@@ -74,7 +64,7 @@ Let's patch fast on newer devices, and move the patched APK to your A6-7 device.
 **Not compatible with our patches now!!!**  
 **Use RVX Builder instead!**
 
-## Method 4. Using RVX Builder (PC/Android)
+## Method 3. Using RVX Builder (PC/Android)
 RVX Builder is a GUI software to build ReVanced apps. Originally developed by reisxd, and forked by inotia00.
 
 See "How to use" section of this page:  
