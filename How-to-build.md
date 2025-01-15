@@ -72,7 +72,8 @@ https://github.com/inotia00/rvx-builder
 
 Before press "Start Patching ->" button, Press the Settings button and change the source settings according to this image.
 
-**EDITED 2025-01-15: Don't change CLI**
+**EDITED 2025-01-15: Don't change CLI**  
+and use cli v5 option
 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/3801cf29-1fe4-427f-ac39-5a0bc218a206" width="360">
 
@@ -93,9 +94,10 @@ auto-cli was deprecated. For PC, Use RVX Builder instead.
 
 The manual patching method on PC.
 
-Use official or inotia00's ReVanced CLI.
+kitadai31 CLI fork is discontinued. Use official or inotia00's ReVanced CLI.
 
-kitadai31 CLI fork is discontinued.
+https://github.com/ReVanced/revanced-cli/releases/latest  
+https://github.com/inotia00/revanced-cli/releases/latest
 
 Download these:
 
@@ -103,8 +105,8 @@ Download these:
 - Patches .rvp file
 - YouTube APK (https://www.apkmirror.com/apk/google-inc/youtube/youtube-17-34-36-release/youtube-17-34-36-2-android-apk-download/)
 
-※ At patches v5.2.1, migrated to revanced-patcher internal library v20+, so ReVanced Integrations is merged into Patches.  
-Integrations are no longer needed.
+※ At patches v5.2.1, revanced-patcher (internal library) has been migrated to v20+ and ReVanced Integrations is merged into Patches.  
+So, Integrations are no longer needed.
 
 Then, run the command like this:
 
