@@ -1,6 +1,8 @@
 # About using RVX Music on Android 5.0 - 7.1
 
-Use the inotia00's original latest ReVanced Extended Music.  
+This fork doesn't have patches for YT Music.
+
+For YT Music, use the inotia00's original latest RVX Patches.  
 https://github.com/inotia00/revanced-patches
 
 It works well on Android 5.0+.
