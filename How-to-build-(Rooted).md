@@ -4,8 +4,8 @@ No MicroG needed.
 
 You must exclude the following patches for Mount install:
 
-- `spoof-streaming-data`
-- `microg-support`
+- `GmsCore support`
+- `Spoof streaming data`
 
 ### ReVanced Manager for Android 6-7
 
@@ -16,20 +16,14 @@ You must exclude the following patches for Mount install:
 5. Exclude two patches
 6. Patch
 
-However, Manager A5-7 uses old mount script.  
-It may causes unmounting problem after reboot device.  
-If you have problem, try Revancify.
-
 ### Revancify and RVX Builder
 It is easy. Just use it.  
 If you are using RVX Builder on PC, connect the device with ADB before launch RVX Builder.
 
-(2024-12-08) Revancify is not compatible. Use RVX Builder instead.
-
 ### ReVanced CLI
 First, install YouTube 17.34.36 apk on your device normally.  
 Connect with ADB before use CLI (run "adb devices"), then patch with `--mount` option  
-Use `-e` option to exclude the two patches
+Use `-d` option to disable the two patches
 
 ## After mount installed:
 You have to detach YouTube from Play Store updates. (Play store brakes mounted apps)
