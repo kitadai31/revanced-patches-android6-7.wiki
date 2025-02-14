@@ -47,7 +47,7 @@ Change to the inotia00's official RVX Patches.
 
 <img width="240" src="https://github.com/user-attachments/assets/334aebda-41f9-41fe-b24d-888397916f39">
 
-After changing these to settings, patch YT Music v6.20.51 or v6.42.55.  
+After changing these two settings, patch YT Music v6.20.51 or v6.42.55 apk.  
 Steps are similar to patching YouTube.
 
 ## Method 2. Use "RVX Manager" on Android 8.0+ devices
