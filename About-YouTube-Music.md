@@ -25,7 +25,7 @@ There are several methods.
 
 Since from RVX Patches [v5.4.1](https://github.com/inotia00/revanced-patches/releases/tag/v5.4.1) (2025-02-13), Music patches support patching on Android 5-7.
 
-Therefore, you can patch directly on the Android 5-7 devices.
+Now you can patch RVX Music on Android 5-7 directly!
 
 ReVanced Manger for Android 5-7  
 https://github.com/kitadai31/revanced-manager-android5-7/releases
