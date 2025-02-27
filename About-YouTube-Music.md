@@ -23,7 +23,7 @@ There are several methods.
 
 ## Method 1. Use "ReVanced Manger for Android 5-7"
 
-Since from RVX Patches [v5.4.1](https://github.com/inotia00/revanced-patches/releases/tag/v5.4.1) (2025-02-13), Music patches support patching on Android 5-7.
+Since from RVX Patches v5.4.1 (2025-02-13), Music patches support patching on Android 5-7.
 
 Now you can patch RVX Music on Android 5-7 directly!
 
