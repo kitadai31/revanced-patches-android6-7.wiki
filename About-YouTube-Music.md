@@ -66,7 +66,7 @@ Then patch YT Music v6.20.51 (Android 5-6) or v6.42.55 (Android 7).
 After patching is completed, press the save [💾] button to save a apk, and move it to the target device.
 
 ## 3. Revancify or RVX Builder
-Termux supports Android 5.0+, so Revancify or RVX Builder are available on Android 5.0-7.1 devices.
+Termux supports Android 7.0+, so Revancify or RVX Builder are available on Android 7.x devices.
 
 Revancify  
 https://github.com/decipher3114/Revancify
@@ -74,11 +74,10 @@ https://github.com/decipher3114/Revancify
 RVX Builder  
 https://github.com/inotia00/rvx-builder/wiki/How-to-use-rvx-builder-on-Android
 
-For Android 5.0-6.0, download Termux from here:  
-https://github.com/termux/termux-app/releases
-
 RVX Builder also supports PC, so patching on PC is an option.  
 https://github.com/inotia00/rvx-builder/releases/latest
+
+> `Android-5` version of Termux cannot be used because it doesn't have a Java JDK package!
 
 ## 4. ReVanced CLI
 Of course, you can patch with revanced-cli manually.
