@@ -3,8 +3,7 @@
 - [Method 1. Using ReVanced Manager (Android)](#method-1-using-revanced-manager-android)
 - [Method 2. Using Revancify (Android)](#method-2-using-revancify-android)
 - [Method 3. Using RVX Builder (PC/Android)](#method-3-using-rvx-builder-pcandroid)
-- ~~Method 4. Using auto-cli (PC)~~
-- [Method 5. Using ReVanced CLI (PC)](#method-5-using-revanced-cli-pc)
+- [Method 4. Using ReVanced CLI (PC)](#method-4-using-revanced-cli-pc)
 - [Rooted](#rooted)
 
 ## Method 1. Using ReVanced Manager (Android)
@@ -58,10 +57,10 @@ https://github.com/decipher3114/Revancify
 
 For Android 7.x, use the official Termux (GitHub or F-droid), not Termux Monet.
 
-> **How to use Termux on Android 6.0?**  
-Use official Termux 0.119.0-beta.1 above.  
-There are Android 5 versions.  
-https://github.com/termux/termux-app/releases
+> **Can I use Termux on Android 6.0?**  
+No.  
+There are Android 5 version of Termux, but it cannot be used for ReVanced.  
+It doesn't have a Java package (openjdk), so it cannot run the ReVanced CLI.
 
 ## Method 3. Using RVX Builder (PC/Android)
 RVX Builder is a GUI software to build ReVanced apps. Originally developed by reisxd, and forked by inotia00.
@@ -78,15 +77,7 @@ So you should click this button at first.
 
 <img src="https://github.com/kitadai31/revanced-patches-android6-7/assets/90122968/e3bd2cd1-2bf3-4dec-9755-010fbfcfefb6" width="360">
 
-## ~~Method 4. Using auto-cli (PC)~~
-~~A bat file to run ReVanced CLI easily.~~
-
-~~auto-cli: ReVanced CLI Automation~~  
-~~https://github.com/taku-nm/auto-cli~~
-
-auto-cli was deprecated. For PC, Use RVX Builder instead.
-
-## Method 5. Using ReVanced CLI (PC)
+## Method 4. Using ReVanced CLI (PC)
 
 The manual patching method on PC.
 
