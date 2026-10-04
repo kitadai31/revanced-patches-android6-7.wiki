@@ -2,10 +2,14 @@
 
 This fork doesn't have patches for YT Music.
 
-For YT Music, use the inotia00's original latest RVX Patches.  
-https://github.com/inotia00/revanced-patches
+For YT Music, use the RVX anddea Patches.  
+https://github.com/anddea/revanced-patches
 
 It supports YT Music `v6.20.51` (Last version for Android 5-6), and `v6.42.55` (Last version for Android 7).
+
+> [!NOTE]
+> The inotia00's original RVX patches are no longer working.  
+> In August 2026, YouTube began restricting the use of older YT Music app versions (6.xx.x–7.xx.x). To work around this, you need to switch to anddea, which has "Spoof app version" feature.
 
 ## YouTube Music support status
 
@@ -18,66 +22,38 @@ Therefore, you have to download this version of YouTube Music APK for these old 
 
 # How to patch
 
-How to patch RVX Music for Android 5.0-7.1 devices?  
+How to patch RVX anddea Music for Android 5.0-7.1 devices?  
 There are several methods.
 
-## Method 1. Use "ReVanced Manger for Android 5-7"
+## Method 1. Use Morphe Manager on Android 8.0+ devices
 
-Since from RVX Patches v5.4.1 (2025-02-13), Music patches support patching on Android 5-7.
+Use Morphe Manager on other Android 8.0+ devices to patch YT Music APK (v6.20.51 or v6.42.55).
 
-Now you can patch RVX Music on Android 5-7 directly!
+Download Morphe Manager  
+https://morphe.software/
 
-ReVanced Manger for Android 5-7  
-https://github.com/kitadai31/revanced-manager-android5-7/releases
+Add anddea patches to the manager.  
+Press the [Patch sources] button at the bottom left of the screen, then add `https://github.com/anddea/revanced-patches` as a remote source URL.
 
-You have to change two settings to patch YT Music.
-
-### • Turn off "Require suggested app version" setting
-
-This is needed to select old supported versions APK such as `v6.20.51` or `v6.42.55`.
-
-<img width="240" src="https://github.com/user-attachments/assets/31d7088a-c8e4-43d1-a274-f552ccfaf3f2">
-
-### • Change source setting
-
-Change to the inotia00's official RVX Patches.
-
-- Open "Alternative sources" setting
-- Set it to `inotia00` and `revanced-patches`
-
-<img width="240" src="https://github.com/user-attachments/assets/334aebda-41f9-41fe-b24d-888397916f39">
-
-After changing these two settings, patch YT Music v6.20.51 or v6.42.55 apk.  
-Steps are similar to patching YouTube.
-
-## Method 2. Use "RVX Manager" on Android 8.0+ devices
-
-Use RVX Manager on other Android 8.0+ devices to patch YT Music APK (v6.20.51 or v6.42.55).
-
-https://github.com/inotia00/revanced-manager/releases
-
-Before start patching, turn off **"Require suggested app version"** from settings.  
-This is needed to select old supported versions APK such as `v6.20.51` or `v6.42.55`.
-
-<img width="240" src="https://github.com/user-attachments/assets/31d7088a-c8e4-43d1-a274-f552ccfaf3f2">
-
-Then patch YT Music v6.20.51 (Android 5-6) or v6.42.55 (Android 7).
+Then patch the YT Music APK.
 
 After patching is completed, press the save [💾] button to save a apk, and move it to the target device.
 
-## 3. Revancify or RVX Builder
-Termux supports Android 7.0+, so Revancify or RVX Builder are available on Android 7.x devices.
+## 2. Revancify-Xisr or Enhancify
+Termux supports Android 7.0+, so those Revancify might be usable for patching on Android 7.x devices.
 
-Revancify  
-https://github.com/decipher3114/Revancify
+Enhancify  
+https://github.com/Graywizard888/Enhancify
 
-RVX Builder  
-https://github.com/inotia00/rvx-builder/wiki/How-to-use-rvx-builder-on-Android
+Revancify-Xisr  
+https://github.com/Xisrr1/Revancify-Xisr
 
-RVX Builder also supports PC, so patching on PC is an option.  
-https://github.com/inotia00/rvx-builder/releases/latest
+(I don't know if it supports the latest version of the Morphe CLI.)
 
 > `Android-5` version of Termux cannot be used because it doesn't have a Java JDK package!
 
-## 4. ReVanced CLI
-Of course, you can patch with revanced-cli manually.
+## 3. Morphe Desktop
+Use Morphe Desktop CUI or GUI on a PC.  
+https://github.com/MorpheApp/morphe-desktop
+
+Termux also can run Morphe Desktop (CUI Only).
